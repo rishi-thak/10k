@@ -1,0 +1,624 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<!-- RRD ActiveDisclosure(SM) XBRL Schema Document - http://www.financial.rrd.com/ -->
+<!-- Creation Date      : 2015-02-26T18:47:01.9464807+00:00 -->
+<!-- Version            : 2.0.3.5 -->
+<!-- Package ID         : DF334BBBF74E026DF96785B0B247D219-0001318605-001412 -->
+<!-- Copyright (c) 2015 R. R. Donnelley & Sons Company. All Rights Reserved. -->
+<schema xmlns:nonnum="http://www.xbrl.org/dtr/type/non-numeric" xmlns:invest="http://xbrl.sec.gov/invest/2013-01-31" xmlns:us-types="http://fasb.org/us-types/2014-01-31" xmlns:stpr="http://xbrl.sec.gov/stpr/2011-01-31" xmlns:tsla="http://www.teslamotors.com/20141231" xmlns:sic="http://xbrl.sec.gov/sic/2011-01-31" xmlns:xbrldt="http://xbrl.org/2005/xbrldt" xmlns:us-gaap="http://fasb.org/us-gaap/2014-01-31" xmlns:dei="http://xbrl.sec.gov/dei/2014-01-31" xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:country="http://xbrl.sec.gov/country/2013-01-31" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:naics="http://xbrl.sec.gov/naics/2011-01-31" xmlns:currency="http://xbrl.sec.gov/currency/2014-01-31" xmlns:exch="http://xbrl.sec.gov/exch/2014-01-31" xmlns:num="http://www.xbrl.org/dtr/type/numeric" attributeFormDefault="unqualified" elementFormDefault="qualified" targetNamespace="http://www.teslamotors.com/20141231" xmlns="http://www.w3.org/2001/XMLSchema">
+  <import schemaLocation="http://www.xbrl.org/2003/xbrl-instance-2003-12-31.xsd" namespace="http://www.xbrl.org/2003/instance" />
+  <import schemaLocation="http://www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd" namespace="http://www.xbrl.org/2003/linkbase" />
+  <import schemaLocation="http://www.xbrl.org/2005/xbrldt-2005.xsd" namespace="http://xbrl.org/2005/xbrldt" />
+  <import schemaLocation="http://www.xbrl.org/dtr/type/numeric-2009-12-16.xsd" namespace="http://www.xbrl.org/dtr/type/numeric" />
+  <import schemaLocation="http://www.xbrl.org/dtr/type/nonNumeric-2009-12-16.xsd" namespace="http://www.xbrl.org/dtr/type/non-numeric" />
+  <import schemaLocation="http://xbrl.fasb.org/us-gaap/2014/elts/us-types-2014-01-31.xsd" namespace="http://fasb.org/us-types/2014-01-31" />
+  <import schemaLocation="http://xbrl.fasb.org/us-gaap/2014/elts/us-gaap-2014-01-31.xsd" namespace="http://fasb.org/us-gaap/2014-01-31" />
+  <import schemaLocation="http://xbrl.sec.gov/dei/2014/dei-2014-01-31.xsd" namespace="http://xbrl.sec.gov/dei/2014-01-31" />
+  <import schemaLocation="http://xbrl.sec.gov/country/2013/country-2013-01-31.xsd" namespace="http://xbrl.sec.gov/country/2013-01-31" />
+  <import schemaLocation="http://xbrl.sec.gov/currency/2014/currency-2014-01-31.xsd" namespace="http://xbrl.sec.gov/currency/2014-01-31" />
+  <import schemaLocation="http://xbrl.sec.gov/exch/2014/exch-2014-01-31.xsd" namespace="http://xbrl.sec.gov/exch/2014-01-31" />
+  <import schemaLocation="http://xbrl.sec.gov/invest/2013/invest-2013-01-31.xsd" namespace="http://xbrl.sec.gov/invest/2013-01-31" />
+  <import schemaLocation="http://xbrl.sec.gov/naics/2011/naics-2011-01-31.xsd" namespace="http://xbrl.sec.gov/naics/2011-01-31" />
+  <import schemaLocation="http://xbrl.sec.gov/sic/2011/sic-2011-01-31.xsd" namespace="http://xbrl.sec.gov/sic/2011-01-31" />
+  <import schemaLocation="http://xbrl.sec.gov/stpr/2011/stpr-2011-01-31.xsd" namespace="http://xbrl.sec.gov/stpr/2011-01-31" />
+  <annotation>
+    <appinfo>
+      <link:roleType id="TemplateLink" roleURI="http://www.teslamotors.com/20141231/role/TemplateLink" xmlns:link="http://www.xbrl.org/2003/linkbase">
+        <link:definition>00000 - Document - Template Link</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:linkbaseRef xlink:arcrole="http://www.w3.org/1999/xlink/properties/linkbase" xlink:href="tsla-20141231_cal.xml" xlink:role="http://www.xbrl.org/2003/role/calculationLinkbaseRef" xlink:title="Calculation Links, all" xlink:type="simple" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:xlink="http://www.w3.org/1999/xlink" />
+      <link:linkbaseRef xlink:arcrole="http://www.w3.org/1999/xlink/properties/linkbase" xlink:href="tsla-20141231_def.xml" xlink:role="http://www.xbrl.org/2003/role/definitionLinkbaseRef" xlink:title="Definition Links, all" xlink:type="simple" />
+      <link:linkbaseRef xlink:arcrole="http://www.w3.org/1999/xlink/properties/linkbase" xlink:href="tsla-20141231_lab.xml" xlink:role="http://www.xbrl.org/2003/role/labelLinkbaseRef" xlink:title="Label Links, all" xlink:type="simple" />
+      <link:linkbaseRef xlink:arcrole="http://www.w3.org/1999/xlink/properties/linkbase" xlink:href="tsla-20141231_pre.xml" xlink:role="http://www.xbrl.org/2003/role/presentationLinkbaseRef" xlink:title="Presentation Links, all" xlink:type="simple" />
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DocumentDocumentAndEntityInformation" id="Role_DocumentDocumentAndEntityInformation">
+        <link:definition>100000 - Document - Document and Entity Information</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/StatementConsolidatedBalanceSheets" id="Role_StatementConsolidatedBalanceSheets">
+        <link:definition>100010 - Statement - Consolidated Balance Sheets</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/StatementConsolidatedBalanceSheetsParenthetical" id="Role_StatementConsolidatedBalanceSheetsParenthetical">
+        <link:definition>100020 - Statement - Consolidated Balance Sheets (Parenthetical)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/StatementConsolidatedStatementsOfOperations" id="Role_StatementConsolidatedStatementsOfOperations">
+        <link:definition>100030 - Statement - Consolidated Statements of Operations</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/StatementConsolidatedStatementsOfComprehensiveLoss" id="Role_StatementConsolidatedStatementsOfComprehensiveLoss">
+        <link:definition>100040 - Statement - Consolidated Statements of Comprehensive Loss</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/StatementConsolidatedStatementsOfStockholdersEquity" id="Role_StatementConsolidatedStatementsOfStockholdersEquity">
+        <link:definition>100050 - Statement - Consolidated Statements of Stockholders&apos; Equity</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/StatementConsolidatedStatementsOfStockholdersEquityParenthetical" id="Role_StatementConsolidatedStatementsOfStockholdersEquityParenthetical">
+        <link:definition>100060 - Statement - Consolidated Statements of Stockholders&apos; Equity (Parenthetical)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/StatementConsolidatedStatementsOfCashFlows" id="Role_StatementConsolidatedStatementsOfCashFlows">
+        <link:definition>100070 - Statement - Consolidated Statements of Cash Flows</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureOverviewOfCompany" id="Role_DisclosureOverviewOfCompany">
+        <link:definition>100080 - Disclosure - Overview of the Company</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureSummaryOfSignificantAccountingPolicies" id="Role_DisclosureSummaryOfSignificantAccountingPolicies">
+        <link:definition>100090 - Disclosure - Summary of Significant Accounting Policies</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureBalanceSheetComponents" id="Role_DisclosureBalanceSheetComponents">
+        <link:definition>100100 - Disclosure - Balance Sheet Components</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureFairValueOfFinancialInstruments" id="Role_DisclosureFairValueOfFinancialInstruments">
+        <link:definition>100110 - Disclosure - Fair Value of Financial Instruments</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureCustomerDeposits" id="Role_DisclosureCustomerDeposits">
+        <link:definition>100120 - Disclosure - Customer Deposits</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureConvertibleNotesAndLongTermDebtObligations" id="Role_DisclosureConvertibleNotesAndLongTermDebtObligations">
+        <link:definition>100130 - Disclosure - Convertible Notes and Long-term Debt Obligations</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureCommonStock" id="Role_DisclosureCommonStock">
+        <link:definition>100140 - Disclosure - Common Stock</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureEquityIncentivePlans" id="Role_DisclosureEquityIncentivePlans">
+        <link:definition>100150 - Disclosure - Equity Incentive Plans</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureIncomeTaxes" id="Role_DisclosureIncomeTaxes">
+        <link:definition>100160 - Disclosure - Income Taxes</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureInformationAboutGeographicAreas" id="Role_DisclosureInformationAboutGeographicAreas">
+        <link:definition>100170 - Disclosure - Information about Geographic Areas</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureCommitmentsAndContingencies" id="Role_DisclosureCommitmentsAndContingencies">
+        <link:definition>100180 - Disclosure - Commitments and Contingencies</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureQuarterlyResultsOfOperations" id="Role_DisclosureQuarterlyResultsOfOperations">
+        <link:definition>100190 - Disclosure - Quarterly Results of Operations</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureSummaryOfSignificantAccountingPoliciesPolicies" id="Role_DisclosureSummaryOfSignificantAccountingPoliciesPolicies">
+        <link:definition>100200 - Disclosure - Summary of Significant Accounting Policies (Policies)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureSummaryOfSignificantAccountingPoliciesTables" id="Role_DisclosureSummaryOfSignificantAccountingPoliciesTables">
+        <link:definition>100210 - Disclosure - Summary of Significant Accounting Policies (Tables)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureBalanceSheetComponentsTables" id="Role_DisclosureBalanceSheetComponentsTables">
+        <link:definition>100220 - Disclosure - Balance Sheet Components (Tables)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureFairValueOfFinancialInstrumentsTables" id="Role_DisclosureFairValueOfFinancialInstrumentsTables">
+        <link:definition>100230 - Disclosure - Fair Value of Financial Instruments (Tables)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureEquityIncentivePlansTables" id="Role_DisclosureEquityIncentivePlansTables">
+        <link:definition>100240 - Disclosure - Equity Incentive Plans (Tables)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureIncomeTaxesTables" id="Role_DisclosureIncomeTaxesTables">
+        <link:definition>100250 - Disclosure - Income Taxes (Tables)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureInformationAboutGeographicAreasTables" id="Role_DisclosureInformationAboutGeographicAreasTables">
+        <link:definition>100260 - Disclosure - Information about Geographic Areas (Tables)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureCommitmentsAndContingenciesTables" id="Role_DisclosureCommitmentsAndContingenciesTables">
+        <link:definition>100270 - Disclosure - Commitments and Contingencies (Tables)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureQuarterlyResultsOfOperationsTables" id="Role_DisclosureQuarterlyResultsOfOperationsTables">
+        <link:definition>100280 - Disclosure - Quarterly Results of Operations (Tables)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureSummaryOfSignificantAccountingPoliciesAdditionalInformationDetail" id="Role_DisclosureSummaryOfSignificantAccountingPoliciesAdditionalInformationDetail">
+        <link:definition>100290 - Disclosure - Summary of Significant Accounting Policies - Additional Information (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureSummaryOfSignificantAccountingPoliciesScheduleOfAccountActivityRelatedToResaleValueGuaranteeProgramDetail" id="Role_DisclosureSummaryOfSignificantAccountingPoliciesScheduleOfAccountActivityRelatedToResaleValueGuaranteeProgramDetail">
+        <link:definition>100300 - Disclosure - Summary of Significant Accounting Policies - Schedule of Account Activity Related to Resale Value Guarantee Program (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureSummaryOfSignificantAccountingPoliciesSummaryOfAccountsReceivableFromOEMCustomersInExcessOf10OfTotalAccountsReceivableDetail" id="Role_DisclosureSummaryOfSignificantAccountingPoliciesSummaryOfAccountsReceivableFromOEMCustomersInExcessOf10OfTotalAccountsReceivableDetail">
+        <link:definition>100310 - Disclosure - Summary of Significant Accounting Policies - Summary of Accounts Receivable from OEM Customers in Excess of 10% of Total Accounts Receivable (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureSummaryOfSignificantAccountingPoliciesScheduleOfEstimatedUsefulLivesOfRelatedAssetsDetail" id="Role_DisclosureSummaryOfSignificantAccountingPoliciesScheduleOfEstimatedUsefulLivesOfRelatedAssetsDetail">
+        <link:definition>100320 - Disclosure - Summary of Significant Accounting Policies - Schedule of Estimated Useful Lives of Related Assets (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureSummaryOfSignificantAccountingPoliciesScheduleOfAccruedWarrantyActivityDetail" id="Role_DisclosureSummaryOfSignificantAccountingPoliciesScheduleOfAccruedWarrantyActivityDetail">
+        <link:definition>100330 - Disclosure - Summary of Significant Accounting Policies - Schedule of Accrued Warranty Activity (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureSummaryOfSignificantAccountingPoliciesScheduleOfPotentialWeightedCommonSharesOutstandingThatWereExcludedFromComputationOfBasicAndDilutedNetLossPerShareOfCommonStockDetail" id="Role_DisclosureSummaryOfSignificantAccountingPoliciesScheduleOfPotentialWeightedCommonSharesOutstandingThatWereExcludedFromComputationOfBasicAndDilutedNetLossPerShareOfCommonStockDetail">
+        <link:definition>100340 - Disclosure - Summary of Significant Accounting Policies - Schedule of Potential Weighted Common Shares Outstanding that were Excluded from Computation of Basic and Diluted Net Loss per Share of Common Stock (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureBalanceSheetComponentsScheduleOfInventoryDetail" id="Role_DisclosureBalanceSheetComponentsScheduleOfInventoryDetail">
+        <link:definition>100350 - Disclosure - Balance Sheet Components - Schedule of Inventory (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureBalanceSheetComponentsAdditionalInformationDetail" id="Role_DisclosureBalanceSheetComponentsAdditionalInformationDetail">
+        <link:definition>100360 - Disclosure - Balance Sheet Components - Additional Information (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureBalanceSheetComponentsScheduleOfPropertyPlantAndEquipmentNetDetail" id="Role_DisclosureBalanceSheetComponentsScheduleOfPropertyPlantAndEquipmentNetDetail">
+        <link:definition>100370 - Disclosure - Balance Sheet Components - Schedule of Property, Plant and Equipment, Net (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureBalanceSheetComponentsScheduleOfAccruedLiabilitiesDetail" id="Role_DisclosureBalanceSheetComponentsScheduleOfAccruedLiabilitiesDetail">
+        <link:definition>100380 - Disclosure - Balance Sheet Components - Schedule of Accrued Liabilities (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureFairValueOfFinancialInstrumentsScheduleOfFairValueHierarchyOfFinancialAssetsCarriedAtFairValueDetail" id="Role_DisclosureFairValueOfFinancialInstrumentsScheduleOfFairValueHierarchyOfFinancialAssetsCarriedAtFairValueDetail">
+        <link:definition>100390 - Disclosure - Fair Value of Financial Instruments - Schedule of Fair Value Hierarchy of Financial Assets Carried at Fair Value (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureFairValueOfFinancialInstrumentsAvailableForSaleMarketableSecuritiesDetail" id="Role_DisclosureFairValueOfFinancialInstrumentsAvailableForSaleMarketableSecuritiesDetail">
+        <link:definition>100400 - Disclosure - Fair Value of Financial Instruments - Available-for-Sale Marketable Securities (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureFairValueOfFinancialInstrumentsScheduleOfChangesInFairValueOfCommonStockWarrantLiabilityDetail" id="Role_DisclosureFairValueOfFinancialInstrumentsScheduleOfChangesInFairValueOfCommonStockWarrantLiabilityDetail">
+        <link:definition>100410 - Disclosure - Fair Value of Financial Instruments - Schedule of Changes in Fair Value of Common Stock Warrant Liability (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureFairValueOfFinancialInstrumentsAdditionalInformationDetail" id="Role_DisclosureFairValueOfFinancialInstrumentsAdditionalInformationDetail">
+        <link:definition>100420 - Disclosure - Fair Value of Financial Instruments - Additional Information (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureCustomerDepositsAdditionalInformationDetail" id="Role_DisclosureCustomerDepositsAdditionalInformationDetail">
+        <link:definition>100430 - Disclosure - Customer Deposits - Additional Information (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureConvertibleNotesAndLongTermDebtObligations025And125ConvertibleSeniorNotesAndBondHedgeAndWarrantTransactionsAdditionalInformationDetail" id="Role_DisclosureConvertibleNotesAndLongTermDebtObligations025And125ConvertibleSeniorNotesAndBondHedgeAndWarrantTransactionsAdditionalInformationDetail">
+        <link:definition>100440 - Disclosure - Convertible Notes and Long-term Debt Obligations - 0.25% and 1.25% Convertible Senior Notes and Bond Hedge and Warrant Transactions - Additional Information (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureConvertibleNotesAndLongTermDebtObligations150ConvertibleSeniorNotesAndBondHedgeAndWarrantTransactionsAdditionalInformationDetail" id="Role_DisclosureConvertibleNotesAndLongTermDebtObligations150ConvertibleSeniorNotesAndBondHedgeAndWarrantTransactionsAdditionalInformationDetail">
+        <link:definition>100450 - Disclosure - Convertible Notes and Long-term Debt Obligations - 1.50% Convertible Senior Notes and Bond Hedge and Warrant Transactions - Additional Information (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureConvertibleNotesAndLongTermDebtObligations150ConvertibleSeniorNotesAndBondHedgeAndWarrantTransactionsAggregateFuturePrincipalPaymentsForConvertibleSeniorNotesDetail" id="Role_DisclosureConvertibleNotesAndLongTermDebtObligations150ConvertibleSeniorNotesAndBondHedgeAndWarrantTransactionsAggregateFuturePrincipalPaymentsForConvertibleSeniorNotesDetail">
+        <link:definition>100460 - Disclosure - Convertible Notes and Long-term Debt Obligations - 1.50% Convertible Senior Notes and Bond Hedge and Warrant Transactions - Aggregate Future Principal Payments For Convertible Senior Notes (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureConvertibleNotesAndLongTermDebtObligationsFullRepaymentOfDepartmentOfEnergyLoanFacilityAdditionalInformationDetail" id="Role_DisclosureConvertibleNotesAndLongTermDebtObligationsFullRepaymentOfDepartmentOfEnergyLoanFacilityAdditionalInformationDetail">
+        <link:definition>100470 - Disclosure - Convertible Notes and Long-term Debt Obligations - Full Repayment of Department of Energy Loan Facility - Additional Information (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureConvertibleNotesAndLongTermDebtObligationsDOEWarrantExpirationAdditionalInformationDetail" id="Role_DisclosureConvertibleNotesAndLongTermDebtObligationsDOEWarrantExpirationAdditionalInformationDetail">
+        <link:definition>100480 - Disclosure - Convertible Notes and Long-term Debt Obligations - DOE Warrant Expiration - Additional Information (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureCommonStockAdditionalInformationDetail" id="Role_DisclosureCommonStockAdditionalInformationDetail">
+        <link:definition>100490 - Disclosure - Common Stock - Additional Information (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureEquityIncentivePlansAdditionalInformationDetail" id="Role_DisclosureEquityIncentivePlansAdditionalInformationDetail">
+        <link:definition>100500 - Disclosure - Equity Incentive Plans - Additional Information (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureEquityIncentivePlansSummaryOfStockOptionAndRSUActivityUnderPlanDetail" id="Role_DisclosureEquityIncentivePlansSummaryOfStockOptionAndRSUActivityUnderPlanDetail">
+        <link:definition>100510 - Disclosure - Equity Incentive Plans - Summary of Stock Option and RSU Activity Under Plan (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureEquityIncentivePlansScheduleOfStockOptionsOutstandingAndExercisableDetail" id="Role_DisclosureEquityIncentivePlansScheduleOfStockOptionsOutstandingAndExercisableDetail">
+        <link:definition>100520 - Disclosure - Equity Incentive Plans - Schedule of Stock Options Outstanding and Exercisable (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureEquityIncentivePlansScheduleOfFairValueOfOptionAwardAndESPPOnGrantDateDetail" id="Role_DisclosureEquityIncentivePlansScheduleOfFairValueOfOptionAwardAndESPPOnGrantDateDetail">
+        <link:definition>100530 - Disclosure - Equity Incentive Plans - Schedule of Fair Value of Option Award and ESPP on Grant Date (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureEquityIncentivePlansSummaryOfStockBasedCompensationExpenseDetail" id="Role_DisclosureEquityIncentivePlansSummaryOfStockBasedCompensationExpenseDetail">
+        <link:definition>100540 - Disclosure - Equity Incentive Plans - Summary of Stock-Based Compensation Expense (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureIncomeTaxesAdditionalInformationDetail" id="Role_DisclosureIncomeTaxesAdditionalInformationDetail">
+        <link:definition>100550 - Disclosure - Income Taxes - Additional Information (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureIncomeTaxesScheduleOfNetLossBeforeProvisionForIncomeTaxesDetail" id="Role_DisclosureIncomeTaxesScheduleOfNetLossBeforeProvisionForIncomeTaxesDetail">
+        <link:definition>100560 - Disclosure - Income Taxes - Schedule of Net Loss before Provision for Income Taxes (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureIncomeTaxesComponentsOfProvisionForIncomeTaxesDetail" id="Role_DisclosureIncomeTaxesComponentsOfProvisionForIncomeTaxesDetail">
+        <link:definition>100570 - Disclosure - Income Taxes - Components of Provision for Income Taxes (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureIncomeTaxesScheduleOfDeferredTaxAssetsLiabilitiesDetail" id="Role_DisclosureIncomeTaxesScheduleOfDeferredTaxAssetsLiabilitiesDetail">
+        <link:definition>100580 - Disclosure - Income Taxes - Schedule of Deferred Tax Assets (Liabilities) (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureIncomeTaxesScheduleOfReconciliationOfStatutoryFederalIncomeTaxesToEffectiveTaxesDetail" id="Role_DisclosureIncomeTaxesScheduleOfReconciliationOfStatutoryFederalIncomeTaxesToEffectiveTaxesDetail">
+        <link:definition>100590 - Disclosure - Income Taxes - Schedule of Reconciliation of Statutory Federal Income Taxes to Effective Taxes (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureIncomeTaxesScheduleOfAggregateChangesInBalanceOfGrossUnrecognizedTaxBenefitsDetail" id="Role_DisclosureIncomeTaxesScheduleOfAggregateChangesInBalanceOfGrossUnrecognizedTaxBenefitsDetail">
+        <link:definition>100600 - Disclosure - Income Taxes - Schedule of Aggregate Changes in Balance of Gross Unrecognized Tax Benefits (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureInformationAboutGeographicAreasAdditionalInformationDetail" id="Role_DisclosureInformationAboutGeographicAreasAdditionalInformationDetail">
+        <link:definition>100610 - Disclosure - Information about Geographic Areas - Additional Information (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureInformationAboutGeographicAreasScheduleOfRevenuesByGeographicAreaDetail" id="Role_DisclosureInformationAboutGeographicAreasScheduleOfRevenuesByGeographicAreaDetail">
+        <link:definition>100620 - Disclosure - Information about Geographic Areas - Schedule of Revenues by Geographic Area (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureInformationAboutGeographicAreasScheduleOfLongLivedAssetsByGeographicAreaDetail" id="Role_DisclosureInformationAboutGeographicAreasScheduleOfLongLivedAssetsByGeographicAreaDetail">
+        <link:definition>100630 - Disclosure - Information about Geographic Areas - Schedule of Long-Lived Assets by Geographic Area (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureCommitmentsAndContingenciesAdditionalInformationDetail" id="Role_DisclosureCommitmentsAndContingenciesAdditionalInformationDetail">
+        <link:definition>100640 - Disclosure - Commitments and Contingencies - Additional Information (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureCommitmentsAndContingenciesScheduleOfFutureMinimumCommitmentsForLeasesDetail" id="Role_DisclosureCommitmentsAndContingenciesScheduleOfFutureMinimumCommitmentsForLeasesDetail">
+        <link:definition>100650 - Disclosure - Commitments and Contingencies - Schedule of Future Minimum Commitments for Leases (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureCommitmentsAndContingenciesScheduleOfFutureMinimumCommitmentsForLeasesDetail2" id="Role_DisclosureCommitmentsAndContingenciesScheduleOfFutureMinimumCommitmentsForLeasesDetail2">
+        <link:definition>100660 - Disclosure - Commitments and Contingencies - Schedule of Future Minimum Commitments for Leases (Detail)2</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType roleURI="http://www.teslamotors.com/20141231/taxonomy/role/DisclosureQuarterlyResultsOfOperationsScheduleOfSelectedQuarterlyResultsOfOperationsDetail" id="Role_DisclosureQuarterlyResultsOfOperationsScheduleOfSelectedQuarterlyResultsOfOperationsDetail">
+        <link:definition>100670 - Disclosure - Quarterly Results of Operations - Schedule of Selected Quarterly Results of Operations (Detail)</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+    </appinfo>
+  </annotation>
+  <element id="tsla_DocumentAndEntityInformationAbstract" name="DocumentAndEntityInformationAbstract" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_ResaleValueGuarantee" name="ResaleValueGuarantee" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" nillable="true" abstract="false" xbrli:balance="credit" />
+  <element id="tsla_StockIssuedDuringPeriodConcurrentPrivatePlacementsValueNewIssues" name="StockIssuedDuringPeriodConcurrentPrivatePlacementsValueNewIssues" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" xbrli:balance="credit" />
+  <element id="tsla_StockIssuedDuringPeriodConcurrentPrivatePlacementsSharesNewIssues" name="StockIssuedDuringPeriodConcurrentPrivatePlacementsSharesNewIssues" type="xbrli:sharesItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_AdjustmentsToAdditionalPaidInCapitalConvertibleDebtDiscount" name="AdjustmentsToAdditionalPaidInCapitalConvertibleDebtDiscount" type="xbrli:sharesItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_AdjustmentsToAdditionalPaidInCapitalConvertibleDebtHedge" name="AdjustmentsToAdditionalPaidInCapitalConvertibleDebtHedge" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" xbrli:balance="credit" />
+  <element id="tsla_ReclassificationsOfPermanentEquityToTemporaryEquity" name="ReclassificationsOfPermanentEquityToTemporaryEquity" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" xbrli:balance="credit" />
+  <element id="tsla_ReclassificationsOfPermanentEquityToTemporaryEquityShares" name="ReclassificationsOfPermanentEquityToTemporaryEquityShares" type="xbrli:sharesItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_StockIssuedDuringPeriodValueRestrictedStock" name="StockIssuedDuringPeriodValueRestrictedStock" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" xbrli:balance="credit" />
+  <element id="tsla_StockIssuedDuringPeriodShareBasedCompensationNetOfSharesWithheldForTaxes" name="StockIssuedDuringPeriodShareBasedCompensationNetOfSharesWithheldForTaxes" type="xbrli:sharesItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_CommonStockOfferingPricePerShare" name="CommonStockOfferingPricePerShare" type="num:perShareItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_CommonStockInitialPublicOfferingIssuanceCosts" name="CommonStockInitialPublicOfferingIssuanceCosts" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" xbrli:balance="debit" />
+  <element id="tsla_CommonStockPrivatePlacementPricePerShare" name="CommonStockPrivatePlacementPricePerShare" type="num:perShareItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_WriteOffOfLoanOriginationCosts" name="WriteOffOfLoanOriginationCosts" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" xbrli:balance="debit" />
+  <element id="tsla_IncreaseDecreaseInInventoriesAndPropertySubjectToOrAvailableForOperatingLease" name="IncreaseDecreaseInInventoriesAndPropertySubjectToOrAvailableForOperatingLease" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" xbrli:balance="credit" />
+  <element id="tsla_IncreaseDecreaseInResaleValueGuarantee" name="IncreaseDecreaseInResaleValueGuarantee" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" xbrli:balance="debit" />
+  <element id="tsla_IncreaseDecreaseInRestrictedCashAndCashEquivalents" name="IncreaseDecreaseInRestrictedCashAndCashEquivalents" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" xbrli:balance="credit" />
+  <element id="tsla_NonCashEstimatedFairMarketValueOfManufacturingFacility" name="NonCashEstimatedFairMarketValueOfManufacturingFacility" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" xbrli:balance="debit" />
+  <element id="tsla_CustomerDepositsTextBlock" name="CustomerDepositsTextBlock" type="nonnum:textBlockItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_PropertySubjectToOrAvailableForOperatingLeaseTextBlock" name="PropertySubjectToOrAvailableForOperatingLeaseTextBlock" type="nonnum:textBlockItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_ScheduleOfActivityRelatedToResaleValueGuaranteeProgramTableTextBlock" name="ScheduleOfActivityRelatedToResaleValueGuaranteeProgramTableTextBlock" type="nonnum:textBlockItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_ScheduleOfPropertyPlantAndEquipmentTextBlock" name="ScheduleOfPropertyPlantAndEquipmentTextBlock" type="nonnum:textBlockItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_ScheduleOfShareBasedPaymentAwardStockOptionsAndEmployeeStockPurchasePlanValuationAssumptionsTableTextBlock" name="ScheduleOfShareBasedPaymentAwardStockOptionsAndEmployeeStockPurchasePlanValuationAssumptionsTableTextBlock" type="nonnum:textBlockItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_ScheduleOfFutureMinimumCommitmentsForCapitalAndOperatingLeasesTableTextBlock" name="ScheduleOfFutureMinimumCommitmentsForCapitalAndOperatingLeasesTableTextBlock" type="nonnum:textBlockItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_SummaryOfSignificantAccountingPoliciesLineItems" name="SummaryOfSignificantAccountingPoliciesLineItems" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_SummaryOfSignificantAccountingPoliciesTable" name="SummaryOfSignificantAccountingPoliciesTable" type="xbrli:stringItemType" substitutionGroup="xbrldt:hypercubeItem" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_SuperchargerNetworkMember" name="SuperchargerNetworkMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_ConnectivityMember" name="ConnectivityMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_SalesToLeasingCompaniesWithGuaranteeMember" name="SalesToLeasingCompaniesWithGuaranteeMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_ModelSMember" name="ModelSMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_RegulatoryCreditsMember" name="RegulatoryCreditsMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_PrepaidMaintenanceProgramMember" name="PrepaidMaintenanceProgramMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_ModelSMaintenanceServiceMember" name="ModelSMaintenanceServiceMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_RoadsterExtendedServicePlanMember" name="RoadsterExtendedServicePlanMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_NewVehicleLimitedWarrantyMember" name="NewVehicleLimitedWarrantyMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_BatteryReplacementPlanMember" name="BatteryReplacementPlanMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_TeslaRoadstersMember" name="TeslaRoadstersMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_TwoThousandEighteenSeniorNotesMember" name="TwoThousandEighteenSeniorNotesMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_TwoThousandNineteenSeniorNotesMember" name="TwoThousandNineteenSeniorNotesMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_TwoThousandTwentyOneSeniorNotesMember" name="TwoThousandTwentyOneSeniorNotesMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_ResaleAndRepurchaseAgreementsMaturityPeriod" name="ResaleAndRepurchaseAgreementsMaturityPeriod" type="xbrli:durationItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_AdditionalDepreciationResultingFromEarlyCancellationOfResaleValueOfGuarantee" name="AdditionalDepreciationResultingFromEarlyCancellationOfResaleValueOfGuarantee" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" xbrli:balance="debit" />
+  <element id="tsla_AdditionalDeferredRevenueResultingFromEarlyCancellationOfResaleValueGuarantee" name="AdditionalDeferredRevenueResultingFromEarlyCancellationOfResaleValueGuarantee" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" xbrli:balance="credit" />
+  <element id="tsla_AdditionalRevenueResultingFromEarlyCancellationOfResaleValueGuarantee" name="AdditionalRevenueResultingFromEarlyCancellationOfResaleValueGuarantee" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" xbrli:balance="credit" />
+  <element id="tsla_OperatingLeasesLineItems" name="OperatingLeasesLineItems" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_OperatingLeasesTable" name="OperatingLeasesTable" type="xbrli:stringItemType" substitutionGroup="xbrldt:hypercubeItem" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_ExtendedWarrantyCoverageVehicleMileage" name="ExtendedWarrantyCoverageVehicleMileage" type="num:lengthItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_ExtendedProductWarrantyPeriod" name="ExtendedProductWarrantyPeriod" type="xbrli:durationItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_AccountsReceivableThresholdPercentage" name="AccountsReceivableThresholdPercentage" type="num:percentItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_CustomerAMember" name="CustomerAMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_CustomerBMember" name="CustomerBMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_CustomerCMember" name="CustomerCMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_PropertyPlantAndEquipmentEstimatedUsefulLifeLineItems" name="PropertyPlantAndEquipmentEstimatedUsefulLifeLineItems" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_PropertyPlantAndEquipmentEstimatedUsefulLifeTable" name="PropertyPlantAndEquipmentEstimatedUsefulLifeTable" type="xbrli:stringItemType" substitutionGroup="xbrldt:hypercubeItem" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_OfficeFurnitureMachineryAndEquipmentMember" name="OfficeFurnitureMachineryAndEquipmentMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_EstimatedProductiveLife" name="EstimatedProductiveLife" type="xbrli:integerItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" nillable="true" abstract="false" />
+  <element id="tsla_WarrantyCostsIncurredForResaleValueGuarantee" name="WarrantyCostsIncurredForResaleValueGuarantee" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" xbrli:balance="credit" />
+  <element id="tsla_ProductWarrantyPeriods" name="ProductWarrantyPeriods" type="xbrli:durationItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_WarrantyCoverageVehicleMileage" name="WarrantyCoverageVehicleMileage" type="num:lengthItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_ProductServicePeriods" name="ProductServicePeriods" type="xbrli:durationItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_ServiceCoverageVehicleMileage" name="ServiceCoverageVehicleMileage" type="num:lengthItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_ExtendedServiceCoverageVehicleMileage" name="ExtendedServiceCoverageVehicleMileage" type="num:lengthItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_ExtendedProductServicePeriod" name="ExtendedProductServicePeriod" type="xbrli:durationItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_ConvertibleSeniorNotesMember" name="ConvertibleSeniorNotesMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_WarrantsIssuedInMayTwoThousandAndThirteenMember" name="WarrantsIssuedInMayTwoThousandAndThirteenMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_EmployeeStockPurchasePlanMember" name="EmployeeStockPurchasePlanMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_DOEWarrantMember" name="DOEWarrantMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_BalanceSheetComponentsLineItems" name="BalanceSheetComponentsLineItems" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_BalanceSheetComponentsTable" name="BalanceSheetComponentsTable" type="xbrli:stringItemType" substitutionGroup="xbrldt:hypercubeItem" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_BuildToSuitArrangementsMember" name="BuildToSuitArrangementsMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_AccruedPurchases" name="AccruedPurchases" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" nillable="true" abstract="false" xbrli:balance="credit" />
+  <element id="tsla_FinancingLeaseObligationCurrent" name="FinancingLeaseObligationCurrent" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" nillable="true" abstract="false" xbrli:balance="credit" />
+  <element id="tsla_ChangesInFairValueOfConvertibleCommonStockWarrantLiability" name="ChangesInFairValueOfConvertibleCommonStockWarrantLiability" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" xbrli:balance="credit" />
+  <element id="tsla_DebtInstrumentMaturityYear" name="DebtInstrumentMaturityYear" type="xbrli:gYearItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_ZeroPointTwoFivePercentSeniorConvertibleNoteDueTwentyNineteenMember" name="ZeroPointTwoFivePercentSeniorConvertibleNoteDueTwentyNineteenMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_OnePointTwoFivePercentSeniorConvertibleNoteDueTwentyTwentyOneMember" name="OnePointTwoFivePercentSeniorConvertibleNoteDueTwentyTwentyOneMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_ZeroPointTwoFiveAndOnePointTwoFivePercentConvertibleSeniorNotesAndBondHedgeAndWarrantTransactionsMember" name="ZeroPointTwoFiveAndOnePointTwoFivePercentConvertibleSeniorNotesAndBondHedgeAndWarrantTransactionsMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_WarrantOneMember" name="WarrantOneMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_DebtInstrumentConvertibleConversionPricePercentage" name="DebtInstrumentConvertibleConversionPricePercentage" type="num:percentItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" nillable="true" abstract="false" />
+  <element id="tsla_PercentageOfPrincipalAmountOfConvertibleNotesIsEqualToRepurchasePrice" name="PercentageOfPrincipalAmountOfConvertibleNotesIsEqualToRepurchasePrice" type="num:percentItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_NoteHedgesNumberOfSharesContractedToBuy" name="NoteHedgesNumberOfSharesContractedToBuy" type="xbrli:sharesItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" nillable="true" abstract="false" />
+  <element id="tsla_PurchasePricePerCommonStock" name="PurchasePricePerCommonStock" type="num:perShareItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" nillable="true" abstract="false" />
+  <element id="tsla_NoteHedgesTransactionCosts" name="NoteHedgesTransactionCosts" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" xbrli:balance="debit" />
+  <element id="tsla_ConversionPricePerShare" name="ConversionPricePerShare" type="num:perShareItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" nillable="true" abstract="false" />
+  <element id="tsla_OnePointFiveZeroPercentSeniorConvertibleNoteMember" name="OnePointFiveZeroPercentSeniorConvertibleNoteMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_ReserveForLoanPrincipalRepayment" name="ReserveForLoanPrincipalRepayment" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" nillable="true" abstract="false" xbrli:balance="credit" />
+  <element id="tsla_DepartmentOfEnergyLoanFacilityTable" name="DepartmentOfEnergyLoanFacilityTable" type="xbrli:stringItemType" substitutionGroup="xbrldt:hypercubeItem" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_DepartmentOfEnergyLoanFacilityMember" name="DepartmentOfEnergyLoanFacilityMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_NumberOfTermLoanFacilitiesAvailable" name="NumberOfTermLoanFacilitiesAvailable" type="xbrli:positiveIntegerItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" nillable="true" abstract="false" />
+  <element id="tsla_LoansInRepaymentInPercentage" name="LoansInRepaymentInPercentage" type="num:percentItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" nillable="true" abstract="false" />
+  <element id="tsla_MinimumPercentageOfCapitalStockHeldByAffiliates" name="MinimumPercentageOfCapitalStockHeldByAffiliates" type="num:percentItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_DebtInstrumentQuarterlyPrincipalRepaymentPercentageInNextTwelveMonths" name="DebtInstrumentQuarterlyPrincipalRepaymentPercentageInNextTwelveMonths" type="num:percentItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_DebtInstrumentQuarterlyPrincipalRepaymentPercentageInThirdYear" name="DebtInstrumentQuarterlyPrincipalRepaymentPercentageInThirdYear" type="num:percentItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_DebtInstrumentQuarterlyPrincipalRepaymentPercentageInFourthAndFifthYear" name="DebtInstrumentQuarterlyPrincipalRepaymentPercentageInFourthAndFifthYear" type="num:percentItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_FairValueWarrant" name="FairValueWarrant" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" xbrli:balance="credit" />
+  <element id="tsla_SeriesEConvertiblePreferredStockMember" name="SeriesEConvertiblePreferredStockMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_OverviewOfCompanyLineItems" name="OverviewOfCompanyLineItems" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_OverviewOfCompanyTable" name="OverviewOfCompanyTable" type="xbrli:stringItemType" substitutionGroup="xbrldt:hypercubeItem" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_ShareBasedCompensationArrangementByShareBasedPaymentAwardAwardVestingPeriods" name="ShareBasedCompensationArrangementByShareBasedPaymentAwardAwardVestingPeriods" type="us-types:durationStringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_SharesReservedToCoverStockAwardsIssuedAndOutstanding" name="SharesReservedToCoverStockAwardsIssuedAndOutstanding" type="xbrli:sharesItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" nillable="true" abstract="false" />
+  <element id="tsla_ModelSEngineeringPrototypeMember" name="ModelSEngineeringPrototypeMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_ModelSValidationPrototypeMember" name="ModelSValidationPrototypeMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_FirstModelSProductionVehicleMember" name="FirstModelSProductionVehicleMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_TenThousandthModelSProductionVehicleMember" name="TenThousandthModelSProductionVehicleMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_MembersOfSeniorManagementAwardMember" name="MembersOfSeniorManagementAwardMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_CEOMember" name="CEOMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_EighthTrancheMember" name="EighthTrancheMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_NinthTrancheMember" name="NinthTrancheMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_TenthTrancheMember" name="TenthTrancheMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_CEOGrantMember" name="CEOGrantMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_TwoThousandAndFourteenEmployeePerformanceBasedStockOptionGrantMember" name="TwoThousandAndFourteenEmployeePerformanceBasedStockOptionGrantMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_FirstModelXProductionVehicleMember" name="FirstModelXProductionVehicleMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_TwelveMonthMemberMember" name="TwelveMonthMemberMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_FirstGenThreeProductionVehicleMemberMember" name="FirstGenThreeProductionVehicleMemberMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_ThreeYearPeriodMemberMember" name="ThreeYearPeriodMemberMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_ShareBasedCompensationArrangementByShareBasedPaymentAwardSharesAvailableForGrantAdditionalOptionsReserved" name="ShareBasedCompensationArrangementByShareBasedPaymentAwardSharesAvailableForGrantAdditionalOptionsReserved" type="xbrli:sharesItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_ShareBasedCompensationArrangementByShareBasedPaymentAwardSharesAvailableForGrantGranted" name="ShareBasedCompensationArrangementByShareBasedPaymentAwardSharesAvailableForGrantGranted" type="xbrli:sharesItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_ShareBasedCompensationArrangementByShareBasedPaymentAwardSharesAvailableForGrantExercised" name="ShareBasedCompensationArrangementByShareBasedPaymentAwardSharesAvailableForGrantExercised" type="xbrli:sharesItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_ShareBasedCompensationArrangementByShareBasedPaymentAwardSharesAvailableForGrantCancelled" name="ShareBasedCompensationArrangementByShareBasedPaymentAwardSharesAvailableForGrantCancelled" type="xbrli:sharesItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_ShareBasedCompensationArrangementByShareBasedPaymentAwardNumberOfSharesTradedForTaxes" name="ShareBasedCompensationArrangementByShareBasedPaymentAwardNumberOfSharesTradedForTaxes" type="xbrli:sharesItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsExercised" name="ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsExercised" type="xbrli:sharesItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsReleased" name="ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsReleased" type="xbrli:sharesItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsExercisedInPeriodWeightedAverageGrantDateFairValue" name="ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsExercisedInPeriodWeightedAverageGrantDateFairValue" type="num:perShareItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsReleasedInPeriodWeightedAverageGrantDateFairValue" name="ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsReleasedInPeriodWeightedAverageGrantDateFairValue" type="num:perShareItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_TwoPointSevenZeroToSixPointOneFiveMember" name="TwoPointSevenZeroToSixPointOneFiveMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_SixPointSixThreeToSixPointSixThreeMember" name="SixPointSixThreeToSixPointSixThreeMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_NinePointNineSixToTwentyEightPointFourFiveMember" name="NinePointNineSixToTwentyEightPointFourFiveMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_TwentyNinePointOneTwoToThirtyOnePointZeroSevenMember" name="TwentyNinePointOneTwoToThirtyOnePointZeroSevenMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_ThirtyOnePointOneSevenToThirtyOnePointOneSevenMember" name="ThirtyOnePointOneSevenToThirtyOnePointOneSevenMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_ThirtyOnePointFourNineToThirtyEightPointFourTwoMember" name="ThirtyOnePointFourNineToThirtyEightPointFourTwoMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_ThirtyNinePointOneZeroToOneHundredSeventyNinePointSevenTwoMember" name="ThirtyNinePointOneZeroToOneHundredSeventyNinePointSevenTwoMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_OneHundredEightyFourPointSixSevenToTwoHundredFiftyNinePointThreeTwoMember" name="OneHundredEightyFourPointSixSevenToTwoHundredFiftyNinePointThreeTwoMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_TwoHundredFiftyNinePointNineFourToTwoHundredFiftyNinePointNineFourMember" name="TwoHundredFiftyNinePointNineFourToTwoHundredFiftyNinePointNineFourMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_TwoHundredEightyTwoPointOneOneToTwoHundredEightyTwoPointOneOneMember" name="TwoHundredEightyTwoPointOneOneToTwoHundredEightyTwoPointOneOneMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_ZeroPointOneFiveToSixPointOneFiveMember" name="ZeroPointOneFiveToSixPointOneFiveMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_NinePointNineSixToTwentyEightPointThreeFiveMember" name="NinePointNineSixToTwentyEightPointThreeFiveMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_TwentyEightPointFourThreeToThirtyOnePointZeroSevenMember" name="TwentyEightPointFourThreeToThirtyOnePointZeroSevenMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_ThirtyOnePointZeroSevenToThirtyOnePointZeroSevenMember" name="ThirtyOnePointZeroSevenToThirtyOnePointZeroSevenMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_ThirtyOnePointFourNineToThirtyFourPointZeroZeroMember" name="ThirtyOnePointFourNineToThirtyFourPointZeroZeroMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_ThirtyFourPointFiveSevenToOneFortyOnePointSixZeroMember" name="ThirtyFourPointFiveSevenToOneFortyOnePointSixZeroMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_OneFortyFourPointSevenZeroToOneFortySevenPointThreeEightMember" name="OneFortyFourPointSevenZeroToOneFortySevenPointThreeEightMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_OneSixtyPointSevenZeroToOneSixtyPointSevenZeroMember" name="OneSixtyPointSevenZeroToOneSixtyPointSevenZeroMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_OneSeventyNinePointSevenTwoToOneSeventyNinePointSevenTwoMember" name="OneSeventyNinePointSevenTwoToOneSeventyNinePointSevenTwoMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_PercentageOfFullyDilutedSharesGrantedOnApproval" name="PercentageOfFullyDilutedSharesGrantedOnApproval" type="num:percentItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_ShareBasedCompensationArrangementByShareBasedPaymentAwardVestingPortionMonthlyBasis" name="ShareBasedCompensationArrangementByShareBasedPaymentAwardVestingPortionMonthlyBasis" type="xbrli:decimalItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_ShareBasedCompensationArrangementByShareBasedPaymentAwardVestingPortion" name="ShareBasedCompensationArrangementByShareBasedPaymentAwardVestingPortion" type="xbrli:pureItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_AdditionalPercentageOfFullyDilutedSharesGrantedOnApproval" name="AdditionalPercentageOfFullyDilutedSharesGrantedOnApproval" type="num:percentItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsAvailableForGrantWithVestingScheduleBasedOnAttainmentOfPerformanceObjective" name="ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsAvailableForGrantWithVestingScheduleBasedOnAttainmentOfPerformanceObjective" type="xbrli:sharesItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_PortionOfStockOptionsScheduledToVestUponSuccessfulCompletionOfPerformanceObjectives" name="PortionOfStockOptionsScheduledToVestUponSuccessfulCompletionOfPerformanceObjectives" type="xbrli:decimalItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_NumberOfTranches" name="NumberOfTranches" type="xbrli:integerItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_MarketCapitalization" name="MarketCapitalization" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" nillable="true" abstract="false" xbrli:balance="credit" />
+  <element id="tsla_InitialMarketCapitalization" name="InitialMarketCapitalization" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" nillable="true" abstract="false" xbrli:balance="credit" />
+  <element id="tsla_GrossMargin" name="GrossMargin" type="num:percentItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_NumberOfVehicleProduction" name="NumberOfVehicleProduction" type="xbrli:integerItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_ShareBasedCompensationArrangementByShareBasedPaymentAwardFairValueAssumptionsExpectedTermForForeignGrants" name="ShareBasedCompensationArrangementByShareBasedPaymentAwardFairValueAssumptionsExpectedTermForForeignGrants" type="xbrli:durationItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_ShareBasedCompensationArrangementByShareBasedPaymentAwardDividedEquallyInNumberOfTranches" name="ShareBasedCompensationArrangementByShareBasedPaymentAwardDividedEquallyInNumberOfTranches" type="xbrli:integerItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_SellingGeneralAndAdministrativeExpenseMember" name="SellingGeneralAndAdministrativeExpenseMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_PercentageOfPayrollDeductionsOfEmployeesEligibleCompensation" name="PercentageOfPayrollDeductionsOfEmployeesEligibleCompensation" type="num:percentItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_ShareBasedCompensationArrangementByShareBasedPaymentAwardNumberOfSharesAvailableForIssuance" name="ShareBasedCompensationArrangementByShareBasedPaymentAwardNumberOfSharesAvailableForIssuance" type="xbrli:sharesItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" nillable="true" abstract="false" />
+  <element id="tsla_IncomeTaxesLineItems" name="IncomeTaxesLineItems" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_IncomeTaxesTable" name="IncomeTaxesTable" type="xbrli:stringItemType" substitutionGroup="xbrldt:hypercubeItem" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_UnitedStatesAndForeignJurisdictionsMember" name="UnitedStatesAndForeignJurisdictionsMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_DeferredTaxAssetsConvertibleNotes" name="DeferredTaxAssetsConvertibleNotes" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" nillable="true" abstract="false" xbrli:balance="debit" />
+  <element id="tsla_OtherTaxCreditCarryforwardExpirationDates" name="OtherTaxCreditCarryforwardExpirationDates" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_UnrecognizedTaxBenefitsOfDeferredTaxAccountingThatWouldNotImpactAnnualEffectiveRate" name="UnrecognizedTaxBenefitsOfDeferredTaxAccountingThatWouldNotImpactAnnualEffectiveRate" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" nillable="true" abstract="false" xbrli:balance="credit" />
+  <element id="tsla_NumberOfReportingSegments" name="NumberOfReportingSegments" type="xbrli:integerItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_OtherCountriesMember" name="OtherCountriesMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_InternationalMember" name="InternationalMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_CommitmentsAndContingenciesLineItems" name="CommitmentsAndContingenciesLineItems" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_CommitmentsAndContingenciesTable" name="CommitmentsAndContingenciesTable" type="xbrli:stringItemType" substitutionGroup="xbrldt:hypercubeItem" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_CaliforniaLeaseMember" name="CaliforniaLeaseMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_NetherlandsLeaseMember" name="NetherlandsLeaseMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_NewUnitedMotorManufacturingIncMember" name="NewUnitedMotorManufacturingIncMember" type="nonnum:domainItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="true" />
+  <element id="tsla_TermsOfAgreementsToLeaseEquipmentUnderCapitalLeases" name="TermsOfAgreementsToLeaseEquipmentUnderCapitalLeases" type="xbrli:durationItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+  <element id="tsla_SiteContingencyCostToBePaidByCompany" name="SiteContingencyCostToBePaidByCompany" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" xbrli:balance="credit" />
+  <element id="tsla_SiteContingencyCostToBePaidInExcessByCompany" name="SiteContingencyCostToBePaidInExcessByCompany" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" xbrli:balance="credit" />
+  <element id="tsla_LowerThresholdThirdPartyLiability" name="LowerThresholdThirdPartyLiability" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" xbrli:balance="credit" />
+  <element id="tsla_UpperThresholdThirdPartyLiability" name="UpperThresholdThirdPartyLiability" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" xbrli:balance="debit" />
+  <element id="tsla_AgreementTermForGovernmentallyRequiredRemediationActivitiesForContamination" name="AgreementTermForGovernmentallyRequiredRemediationActivitiesForContamination" type="xbrli:durationItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" nillable="true" abstract="false" />
+</schema>

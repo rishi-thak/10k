@@ -1,0 +1,593 @@
+<?xml version="1.0" encoding="US-ASCII"?>
+<!-- RR Donnelley Xcelerate Taxonomy Calculation Linkbase, based on XBRL 2.1  http://www.rrdonnelley.com/ -->
+<!-- Version: 6.20.1 -->
+<!-- Round: 6 -->
+<!-- Creation date: 2013-03-07T20:41:41Z -->
+<!-- Copyright (c) 2005-2013 R.R. Donnelley & Sons Company All Rights Reserved. -->
+<linkbase xmlns="http://www.xbrl.org/2003/linkbase"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:xlink="http://www.w3.org/1999/xlink"
+  xsi:schemaLocation="http://www.xbrl.org/2003/linkbase http://www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd">
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DocumentDocumentandEntityInformation" roleURI="http://www.teslamotors.com/taxonomy/role/DocumentDocumentandEntityInformation"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_StatementOfFinancialPositionClassified" roleURI="http://www.teslamotors.com/taxonomy/role/StatementOfFinancialPositionClassified"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_StatementOfFinancialPositionClassifiedParen" roleURI="http://www.teslamotors.com/taxonomy/role/StatementOfFinancialPositionClassifiedParenthetical"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_StatementOfIncome" roleURI="http://www.teslamotors.com/taxonomy/role/StatementOfIncome"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_StatementOfOtherComprehensiveIncome" roleURI="http://www.teslamotors.com/taxonomy/role/StatementOfOtherComprehensiveIncome"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_StatementOfShareholdersEquityAndOtherComprehensiveIncome" roleURI="http://www.teslamotors.com/taxonomy/role/StatementOfShareholdersEquityAndOtherComprehensiveIncome"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_StatementOfShareholdersEquityAndOtherComprehensiveIncomeParen" roleURI="http://www.teslamotors.com/taxonomy/role/StatementOfShareholdersEquityAndOtherComprehensiveIncomeParenthetical"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_StatementOfCashFlowsIndirect" roleURI="http://www.teslamotors.com/taxonomy/role/StatementOfCashFlowsIndirect"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureOverviewOfCompanyAdditionalInformation" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureOverviewOfCompanyAdditionalInformation"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureSummaryOfSignificantAccountingPoliciesScheduleOfAutomotiveSales" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureSummaryOfSignificantAccountingPoliciesScheduleOfAutomotiveSales"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureSummaryOfSignificantAccountingPoliciesAdditionalInformation" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureSummaryOfSignificantAccountingPoliciesAdditionalInformation"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureSummaryOfSignificantAccountingPoliciesSummaryOfAccountsReceivableInExcessOfTenOfTotalAccountsReceivable" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureSummaryOfSignificantAccountingPoliciesSummaryOfAccountsReceivableInExcessOfTenOfTotalAccountsReceivable"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureSummaryOfSignificantAccountingPoliciesScheduleOfEstimatedUsefulLivesOfRelatedAssets" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureSummaryOfSignificantAccountingPoliciesScheduleOfEstimatedUsefulLivesOfRelatedAssets"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureSummaryOfSignificantAccountingPoliciesScheduleOfAccruedWarrantyActivity" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureSummaryOfSignificantAccountingPoliciesScheduleOfAccruedWarrantyActivity"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureSummaryOfSignificantAccountingPoliciesScheduleOfPotentialCommonSharesOutstandingThatWereExcludedFromComputationOfBasicAndDiluted" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureSummaryOfSignificantAccountingPoliciesScheduleOfPotentialCommonSharesOutstandingThatWereExcludedFromComputationOfBasicAndDiluted"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureBalanceSheetComponentsScheduleOfInventory" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureBalanceSheetComponentsScheduleOfInventory"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureBalanceSheetComponentsAdditionalInformation" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureBalanceSheetComponentsAdditionalInformation"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureBalanceSheetComponentsScheduleOfPropertyPlantAndEquipmentNet" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureBalanceSheetComponentsScheduleOfPropertyPlantAndEquipmentNet"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureBalanceSheetComponentsScheduleOfOtherAssets" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureBalanceSheetComponentsScheduleOfOtherAssets"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureBalanceSheetComponentsScheduleOfAccruedLiabilities" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureBalanceSheetComponentsScheduleOfAccruedLiabilities"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureBalanceSheetComponentsScheduleOfOtherLongTermLiabilities" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureBalanceSheetComponentsScheduleOfOtherLongTermLiabilities"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureFairValueOfFinancialInstrumentsScheduleOfFairValueHierarchyOfFinancialAssetsAndFinancialLiabilitiesCarriedAtFairValue" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureFairValueOfFinancialInstrumentsScheduleOfFairValueHierarchyOfFinancialAssetsAndFinancialLiabilitiesCarriedAtFairValue"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureFairValueOfFinancialInstrumentsScheduleOfAvailableforSaleMarketableSecurities" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureFairValueOfFinancialInstrumentsScheduleOfAvailableforSaleMarketableSecurities"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureFairValueOfFinancialInstrumentsScheduleOfChangesInFairValueOfCommonStockWarrantLiability" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureFairValueOfFinancialInstrumentsScheduleOfChangesInFairValueOfCommonStockWarrantLiability"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureFairValueOfFinancialInstrumentsAdditionalInformation" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureFairValueOfFinancialInstrumentsAdditionalInformation"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureReservationPaymentsAdditionalInformation" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureReservationPaymentsAdditionalInformation"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureConvertiblePreferredStockScheduleOfConvertiblePreferredStockPriorToConversionIntoCommonStock" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureConvertiblePreferredStockScheduleOfConvertiblePreferredStockPriorToConversionIntoCommonStock"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureConvertiblePreferredStockScheduleOfConvertiblePreferredStockPriorToConversionIntoCommonStockParenthetical" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureConvertiblePreferredStockScheduleOfConvertiblePreferredStockPriorToConversionIntoCommonStockParenthetical"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureConvertiblePreferredStockAdditionalInformation" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureConvertiblePreferredStockAdditionalInformation"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureConvertiblePreferredStockWarrantsAdditionalInformation" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureConvertiblePreferredStockWarrantsAdditionalInformation"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureDepartmentOfEnergyLoanFacilityAdditionalInformation" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureDepartmentOfEnergyLoanFacilityAdditionalInformation"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureDepartmentOfEnergyLoanFacilityScheduleOfDoeLoanFacilityDrawDowns" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureDepartmentOfEnergyLoanFacilityScheduleOfDoeLoanFacilityDrawDowns"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureCommonStockAdditionalInformation" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureCommonStockAdditionalInformation"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureEquityIncentivePlansAdditionalInformation" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureEquityIncentivePlansAdditionalInformation"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureEquityIncentivePlansSummaryOfOptionActivityUnderPlan" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureEquityIncentivePlansSummaryOfOptionActivityUnderPlan"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureEquityIncentivePlansScheduleOfStockOptionsOutstandingAndExercisable" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureEquityIncentivePlansScheduleOfStockOptionsOutstandingAndExercisable"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureEquityIncentivePlansScheduleOfFairValueOfOptionAwardAndEmployeeStockPurchasePlanOnGrantDate" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureEquityIncentivePlansScheduleOfFairValueOfOptionAwardAndEmployeeStockPurchasePlanOnGrantDate"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureEquityIncentivePlansScheduleOfFairValueOfCommonStock" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureEquityIncentivePlansScheduleOfFairValueOfCommonStock"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureEquityIncentivePlansSummaryOfConsolidatedStockBasedCompensationExpense" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureEquityIncentivePlansSummaryOfConsolidatedStockBasedCompensationExpense"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureIncomeTaxesAdditionalInformation" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureIncomeTaxesAdditionalInformation"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureIncomeTaxesScheduleOfNetLossBeforeProvisionForIncomeTaxes" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureIncomeTaxesScheduleOfNetLossBeforeProvisionForIncomeTaxes"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureIncomeTaxesComponentsOfProvisionForIncomeTaxes" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureIncomeTaxesComponentsOfProvisionForIncomeTaxes"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureIncomeTaxesScheduleOfDeferredTaxAssetsLiabilities" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureIncomeTaxesScheduleOfDeferredTaxAssetsLiabilities"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureIncomeTaxesScheduleOfReconciliationOfStatutoryFederalIncomeTaxesToEffectiveTaxes" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureIncomeTaxesScheduleOfReconciliationOfStatutoryFederalIncomeTaxesToEffectiveTaxes"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureIncomeTaxesScheduleOfAggregateChangesInBalanceOfGrossUnrecognizedTaxBenefits" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureIncomeTaxesScheduleOfAggregateChangesInBalanceOfGrossUnrecognizedTaxBenefits"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureInformationAboutGeographicAreasAdditionalInformation" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureInformationAboutGeographicAreasAdditionalInformation"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureInformationAboutGeographicAreasScheduleOfRevenuesByGeographicArea" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureInformationAboutGeographicAreasScheduleOfRevenuesByGeographicArea"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureInformationAboutGeographicAreasScheduleOfLongLivedAssetsByGeographicArea" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureInformationAboutGeographicAreasScheduleOfLongLivedAssetsByGeographicArea"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureStrategicPartnershipsAdditionalInformation" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureStrategicPartnershipsAdditionalInformation"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureCommitmentsAndContingenciesAdditionalInformation" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureCommitmentsAndContingenciesAdditionalInformation"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureCommitmentsAndContingenciesScheduleOfFutureMinimumCommitmentsForLeases" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureCommitmentsAndContingenciesScheduleOfFutureMinimumCommitmentsForLeases"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureCommitmentsAndContingenciesScheduleOfFutureLoanRepayments" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureCommitmentsAndContingenciesScheduleOfFutureLoanRepayments"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureSubsequentEventsAdditionalInformation" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureSubsequentEventsAdditionalInformation"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureQuarterlyResultsOfOperationsScheduleOfSelectedQuarterlyResultsOfOperations" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureQuarterlyResultsOfOperationsScheduleOfSelectedQuarterlyResultsOfOperations"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#DisclosureRestatementOfUnauditedCondensedConsolidatedFinancialStatementsRestatementsOfCondensedConsolidatedStatementsOfCashFlows" roleURI="http://www.teslamotors.com/taxonomy/role/DisclosureRestatementOfUnauditedCondensedConsolidatedFinancialStatementsRestatementsOfCondensedConsolidatedStatementsOfCashFlows"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_NotesToFinancialStatementsNatureOfOperations" roleURI="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsNatureOfOperations"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_NotesToFinancialStatementsSignificantAccountingPoliciesTextBlock" roleURI="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsSignificantAccountingPoliciesTextBlock"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_NotesToFinancialStatementsSignificantAccountingPoliciesTextBlockPolicies" roleURI="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsSignificantAccountingPoliciesTextBlockPolicies"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_NotesToFinancialStatementsSignificantAccountingPoliciesTextBlockTables" roleURI="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsSignificantAccountingPoliciesTextBlockTables"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_NotesToFinancialStatementsSupplementalBalanceSheetDisclosuresTextBlock" roleURI="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsSupplementalBalanceSheetDisclosuresTextBlock"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_NotesToFinancialStatementsSupplementalBalanceSheetDisclosuresTextBlockTables" roleURI="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsSupplementalBalanceSheetDisclosuresTextBlockTables"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_NotesToFinancialStatementsFairValueDisclosuresTextBlock" roleURI="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsFairValueDisclosuresTextBlock"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_NotesToFinancialStatementsFairValueDisclosuresTextBlockTables" roleURI="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsFairValueDisclosuresTextBlockTables"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_NotesToFinancialStatementsReservationPaymentsTextBlock" roleURI="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsReservationPaymentsTextBlock"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_NotesToFinancialStatementsPreferredStockTextBlock" roleURI="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsPreferredStockTextBlock"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_NotesToFinancialStatementsPreferredStockTextBlockTables" roleURI="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsPreferredStockTextBlockTables"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_NotesToFinancialStatementsConvertiblePreferredStockWarrantsTextBlock" roleURI="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsConvertiblePreferredStockWarrantsTextBlock"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_NotesToFinancialStatementsDebtDisclosureTextBlock" roleURI="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsDebtDisclosureTextBlock"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_NotesToFinancialStatementsDebtDisclosureTextBlockTables" roleURI="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsDebtDisclosureTextBlockTables"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_NotesToFinancialStatementsStockholdersEquityNoteDisclosureTextBlock" roleURI="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsStockholdersEquityNoteDisclosureTextBlock"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_NotesToFinancialStatementsShareholdersEquityAndShareBasedPaymentsTextBlock" roleURI="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsShareholdersEquityAndShareBasedPaymentsTextBlock"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_NotesToFinancialStatementsShareholdersEquityAndShareBasedPaymentsTextBlockTables" roleURI="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsShareholdersEquityAndShareBasedPaymentsTextBlockTables"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_NotesToFinancialStatementsIncomeTaxDisclosureTextBlock" roleURI="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsIncomeTaxDisclosureTextBlock"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_NotesToFinancialStatementsIncomeTaxDisclosureTextBlockTables" roleURI="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsIncomeTaxDisclosureTextBlockTables"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_NotesToFinancialStatementsSegmentReportingDisclosureTextBlock" roleURI="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsSegmentReportingDisclosureTextBlock"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_NotesToFinancialStatementsSegmentReportingDisclosureTextBlockTables" roleURI="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsSegmentReportingDisclosureTextBlockTables"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_NotesToFinancialStatementsLongTermContractsOrProgramsDisclosureTextBlock" roleURI="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsLongTermContractsOrProgramsDisclosureTextBlock"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_NotesToFinancialStatementsCommitmentsAndContingenciesDisclosureTextBlock" roleURI="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsCommitmentsAndContingenciesDisclosureTextBlock"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_NotesToFinancialStatementsCommitmentsAndContingenciesDisclosureTextBlockTables" roleURI="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsCommitmentsAndContingenciesDisclosureTextBlockTables"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_NotesToFinancialStatementsSubsequentEventsTextBlock" roleURI="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsSubsequentEventsTextBlock"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_NotesToFinancialStatementsQuarterlyFinancialInformationTextBlock" roleURI="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsQuarterlyFinancialInformationTextBlock"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_NotesToFinancialStatementsQuarterlyFinancialInformationTextBlockTables" roleURI="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsQuarterlyFinancialInformationTextBlockTables"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_NotesToFinancialStatementsCondensedFinancialStatementsTextBlock" roleURI="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsCondensedFinancialStatementsTextBlock"/>
+  <roleRef xlink:type="simple" xlink:href="tsla-20121231.xsd#Role_NotesToFinancialStatementsCondensedFinancialStatementsTextBlockTables" roleURI="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsCondensedFinancialStatementsTextBlockTables"/>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DocumentDocumentandEntityInformation">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/StatementOfFinancialPositionClassified">
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_AccountsPayableCurrent" xlink:label="us-gaap_AccountsPayableCurrent"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_AccountsReceivableNetCurrent" xlink:label="us-gaap_AccountsReceivableNetCurrent"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_AccruedLiabilitiesCurrent" xlink:label="us-gaap_AccruedLiabilitiesCurrent"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_AccumulatedOtherComprehensiveIncomeLossNetOfTax" xlink:label="us-gaap_AccumulatedOtherComprehensiveIncomeLossNetOfTax"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_AdditionalPaidInCapital" xlink:label="us-gaap_AdditionalPaidInCapital"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_Assets" xlink:label="us-gaap_Assets"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_AssetsCurrent" xlink:label="us-gaap_AssetsCurrent"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_CapitalLeaseObligationsCurrent" xlink:label="us-gaap_CapitalLeaseObligationsCurrent"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_CapitalLeaseObligationsNoncurrent" xlink:label="us-gaap_CapitalLeaseObligationsNoncurrent"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_CashAndCashEquivalentsAtCarryingValue" xlink:label="us-gaap_CashAndCashEquivalentsAtCarryingValue"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_CommonStockValue" xlink:label="us-gaap_CommonStockValue"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_CustomerAdvancesCurrent" xlink:label="us-gaap_CustomerAdvancesCurrent"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_DeferredRevenueCurrent" xlink:label="us-gaap_DeferredRevenueCurrent"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_DeferredRevenueNoncurrent" xlink:label="us-gaap_DeferredRevenueNoncurrent"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_DerivativeLiabilitiesNoncurrent" xlink:label="us-gaap_DerivativeLiabilitiesNoncurrent"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_InventoryNet" xlink:label="us-gaap_InventoryNet"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_Liabilities" xlink:label="us-gaap_Liabilities"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_LiabilitiesAndStockholdersEquity" xlink:label="us-gaap_LiabilitiesAndStockholdersEquity"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_LiabilitiesCurrent" xlink:label="us-gaap_LiabilitiesCurrent"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_LongTermDebtCurrent" xlink:label="us-gaap_LongTermDebtCurrent"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_LongTermDebtNoncurrent" xlink:label="us-gaap_LongTermDebtNoncurrent"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_MarketableSecuritiesCurrent" xlink:label="us-gaap_MarketableSecuritiesCurrent"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_OtherAssetsNoncurrent" xlink:label="us-gaap_OtherAssetsNoncurrent"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_OtherLiabilitiesNoncurrent" xlink:label="us-gaap_OtherLiabilitiesNoncurrent"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_PreferredStockValue" xlink:label="us-gaap_PreferredStockValue"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_PrepaidExpenseAndOtherAssetsCurrent" xlink:label="us-gaap_PrepaidExpenseAndOtherAssetsCurrent"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_PropertyPlantAndEquipmentNet" xlink:label="us-gaap_PropertyPlantAndEquipmentNet"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_PropertySubjectToOrAvailableForOperatingLeaseNet" xlink:label="us-gaap_PropertySubjectToOrAvailableForOperatingLeaseNet"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_RestrictedCashAndCashEquivalentsAtCarryingValue" xlink:label="us-gaap_RestrictedCashAndCashEquivalentsAtCarryingValue"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_RestrictedCashAndCashEquivalentsNoncurrent" xlink:label="us-gaap_RestrictedCashAndCashEquivalentsNoncurrent"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_RetainedEarningsAccumulatedDeficit" xlink:label="us-gaap_RetainedEarningsAccumulatedDeficit"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_StockholdersEquity" xlink:label="us-gaap_StockholdersEquity"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_Assets" xlink:to="us-gaap_AssetsCurrent" order="1.0700" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_Assets" xlink:to="us-gaap_PropertySubjectToOrAvailableForOperatingLeaseNet" order="1.0800" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_Assets" xlink:to="us-gaap_PropertyPlantAndEquipmentNet" order="1.0900" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_Assets" xlink:to="us-gaap_RestrictedCashAndCashEquivalentsNoncurrent" order="1.1000" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_Assets" xlink:to="us-gaap_OtherAssetsNoncurrent" order="1.1100" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_AssetsCurrent" xlink:to="us-gaap_CashAndCashEquivalentsAtCarryingValue" order="1.0100" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_AssetsCurrent" xlink:to="us-gaap_MarketableSecuritiesCurrent" order="1.0200" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_AssetsCurrent" xlink:to="us-gaap_RestrictedCashAndCashEquivalentsAtCarryingValue" order="1.0300" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_AssetsCurrent" xlink:to="us-gaap_AccountsReceivableNetCurrent" order="1.0400" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_AssetsCurrent" xlink:to="us-gaap_InventoryNet" order="1.0500" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_AssetsCurrent" xlink:to="us-gaap_PrepaidExpenseAndOtherAssetsCurrent" order="1.0600" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_Liabilities" xlink:to="us-gaap_LiabilitiesCurrent" order="1.1800" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_Liabilities" xlink:to="us-gaap_DerivativeLiabilitiesNoncurrent" order="1.1900" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_Liabilities" xlink:to="us-gaap_CapitalLeaseObligationsNoncurrent" order="1.2000" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_Liabilities" xlink:to="us-gaap_DeferredRevenueNoncurrent" order="1.2100" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_Liabilities" xlink:to="us-gaap_LongTermDebtNoncurrent" order="1.2200" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_Liabilities" xlink:to="us-gaap_OtherLiabilitiesNoncurrent" order="1.2300" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_LiabilitiesAndStockholdersEquity" xlink:to="us-gaap_Liabilities" order="1.2400" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_LiabilitiesAndStockholdersEquity" xlink:to="us-gaap_PreferredStockValue" order="1.2500" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_LiabilitiesAndStockholdersEquity" xlink:to="us-gaap_StockholdersEquity" order="1.3000" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_LiabilitiesCurrent" xlink:to="us-gaap_AccountsPayableCurrent" order="1.1200" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_LiabilitiesCurrent" xlink:to="us-gaap_AccruedLiabilitiesCurrent" order="1.1300" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_LiabilitiesCurrent" xlink:to="us-gaap_DeferredRevenueCurrent" order="1.1400" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_LiabilitiesCurrent" xlink:to="us-gaap_CapitalLeaseObligationsCurrent" order="1.1500" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_LiabilitiesCurrent" xlink:to="us-gaap_CustomerAdvancesCurrent" order="1.1600" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_LiabilitiesCurrent" xlink:to="us-gaap_LongTermDebtCurrent" order="1.1700" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_StockholdersEquity" xlink:to="us-gaap_CommonStockValue" order="1.2600" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_StockholdersEquity" xlink:to="us-gaap_AdditionalPaidInCapital" order="1.2700" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_StockholdersEquity" xlink:to="us-gaap_AccumulatedOtherComprehensiveIncomeLossNetOfTax" order="1.2800" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_StockholdersEquity" xlink:to="us-gaap_RetainedEarningsAccumulatedDeficit" order="1.2900" weight="1.00" priority="2" use="optional"/>
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/StatementOfFinancialPositionClassifiedParenthetical">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/StatementOfIncome">
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_CostOfGoodsSold" xlink:label="us-gaap_CostOfGoodsSold"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_CostOfRevenue" xlink:label="us-gaap_CostOfRevenue"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_CostOfServices" xlink:label="us-gaap_CostOfServices"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_GrossProfit" xlink:label="us-gaap_GrossProfit"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest" xlink:label="us-gaap_IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_IncomeTaxExpenseBenefit" xlink:label="us-gaap_IncomeTaxExpenseBenefit"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_InterestExpense" xlink:label="us-gaap_InterestExpense"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_InvestmentIncomeInterest" xlink:label="us-gaap_InvestmentIncomeInterest"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_NetIncomeLoss" xlink:label="us-gaap_NetIncomeLoss"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_OperatingExpenses" xlink:label="us-gaap_OperatingExpenses"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_OperatingIncomeLoss" xlink:label="us-gaap_OperatingIncomeLoss"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_OtherNonoperatingIncomeExpense" xlink:label="us-gaap_OtherNonoperatingIncomeExpense"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_ResearchAndDevelopmentExpense" xlink:label="us-gaap_ResearchAndDevelopmentExpense"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_Revenues" xlink:label="us-gaap_Revenues"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_SalesRevenueGoodsNet" xlink:label="us-gaap_SalesRevenueGoodsNet"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_SalesRevenueServicesNet" xlink:label="us-gaap_SalesRevenueServicesNet"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_SellingGeneralAndAdministrativeExpense" xlink:label="us-gaap_SellingGeneralAndAdministrativeExpense"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_CostOfRevenue" xlink:to="us-gaap_CostOfGoodsSold" order="1.0400" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_CostOfRevenue" xlink:to="us-gaap_CostOfServices" order="1.0500" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_GrossProfit" xlink:to="us-gaap_Revenues" order="1.0300" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_GrossProfit" xlink:to="us-gaap_CostOfRevenue" order="1.0600" weight="-1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest" xlink:to="us-gaap_OperatingIncomeLoss" order="1.1100" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest" xlink:to="us-gaap_InvestmentIncomeInterest" order="1.1200" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest" xlink:to="us-gaap_InterestExpense" order="1.1300" weight="-1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest" xlink:to="us-gaap_OtherNonoperatingIncomeExpense" order="1.1400" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetIncomeLoss" xlink:to="us-gaap_IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest" order="1.1500" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetIncomeLoss" xlink:to="us-gaap_IncomeTaxExpenseBenefit" order="1.1600" weight="-1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_OperatingExpenses" xlink:to="us-gaap_ResearchAndDevelopmentExpense" order="1.0800" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_OperatingExpenses" xlink:to="us-gaap_SellingGeneralAndAdministrativeExpense" order="1.0900" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_OperatingIncomeLoss" xlink:to="us-gaap_GrossProfit" order="1.0700" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_OperatingIncomeLoss" xlink:to="us-gaap_OperatingExpenses" order="1.1000" weight="-1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_Revenues" xlink:to="us-gaap_SalesRevenueGoodsNet" order="1.0100" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_Revenues" xlink:to="us-gaap_SalesRevenueServicesNet" order="1.0200" weight="1.00" priority="2" use="optional"/>
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/StatementOfOtherComprehensiveIncome">
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_ComprehensiveIncomeNetOfTax" xlink:label="us-gaap_ComprehensiveIncomeNetOfTax"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_MarketableSecuritiesUnrealizedGainLoss" xlink:label="us-gaap_MarketableSecuritiesUnrealizedGainLoss"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_NetIncomeLoss" xlink:label="us-gaap_NetIncomeLoss"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_OtherComprehensiveIncomeLossNetOfTax" xlink:label="us-gaap_OtherComprehensiveIncomeLossNetOfTax"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_OtherComprehensiveIncomeLossReclassificationAdjustmentForSaleOfSecuritiesIncludedInNetIncomeNetOfTax" xlink:label="us-gaap_OtherComprehensiveIncomeLossReclassificationAdjustmentForSaleOfSecuritiesIncludedInNetIncomeNetOfTax"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_ComprehensiveIncomeNetOfTax" xlink:to="us-gaap_NetIncomeLoss" order="1.0100" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_ComprehensiveIncomeNetOfTax" xlink:to="us-gaap_OtherComprehensiveIncomeLossNetOfTax" order="1.0400" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_OtherComprehensiveIncomeLossNetOfTax" xlink:to="us-gaap_MarketableSecuritiesUnrealizedGainLoss" order="1.0200" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_OtherComprehensiveIncomeLossNetOfTax" xlink:to="us-gaap_OtherComprehensiveIncomeLossReclassificationAdjustmentForSaleOfSecuritiesIncludedInNetIncomeNetOfTax" order="1.0300" weight="1.00" priority="2" use="optional"/>
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/StatementOfShareholdersEquityAndOtherComprehensiveIncome">
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_ComprehensiveIncomeNetOfTax" xlink:label="us-gaap_ComprehensiveIncomeNetOfTax"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_NetIncomeLoss" xlink:label="us-gaap_NetIncomeLoss"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_OtherComprehensiveIncomeLossAvailableForSaleSecuritiesAdjustmentNetOfTax" xlink:label="us-gaap_OtherComprehensiveIncomeLossAvailableForSaleSecuritiesAdjustmentNetOfTax"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_ComprehensiveIncomeNetOfTax" xlink:to="us-gaap_NetIncomeLoss" order="1.0100" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_ComprehensiveIncomeNetOfTax" xlink:to="us-gaap_OtherComprehensiveIncomeLossAvailableForSaleSecuritiesAdjustmentNetOfTax" order="1.0200" weight="1.00" priority="2" use="optional"/>
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/StatementOfShareholdersEquityAndOtherComprehensiveIncomeParenthetical">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/StatementOfCashFlowsIndirect">
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_AccretionAmortizationOfDiscountsAndPremiumsInvestments" xlink:label="us-gaap_AccretionAmortizationOfDiscountsAndPremiumsInvestments"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_CashAndCashEquivalentsPeriodIncreaseDecrease" xlink:label="us-gaap_CashAndCashEquivalentsPeriodIncreaseDecrease"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_DepreciationAndAmortization" xlink:label="us-gaap_DepreciationAndAmortization"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_ExcessTaxBenefitFromShareBasedCompensationFinancingActivities" xlink:label="us-gaap_ExcessTaxBenefitFromShareBasedCompensationFinancingActivities"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_ExcessTaxBenefitFromShareBasedCompensationOperatingActivities" xlink:label="us-gaap_ExcessTaxBenefitFromShareBasedCompensationOperatingActivities"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_GainLossOnDispositionOfProperty" xlink:label="us-gaap_GainLossOnDispositionOfProperty"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_IncreaseDecreaseInAccountsPayable" xlink:label="us-gaap_IncreaseDecreaseInAccountsPayable"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_IncreaseDecreaseInAccountsReceivable" xlink:label="us-gaap_IncreaseDecreaseInAccountsReceivable"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_IncreaseDecreaseInAccruedLiabilities" xlink:label="us-gaap_IncreaseDecreaseInAccruedLiabilities"/>
+    <loc xlink:type="locator" xlink:href="tsla-20121231.xsd#tsla_IncreaseDecreaseInDeferredDevelopmentCompensation" xlink:label="tsla_IncreaseDecreaseInDeferredDevelopmentCompensation"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_IncreaseDecreaseInDeferredRevenue" xlink:label="us-gaap_IncreaseDecreaseInDeferredRevenue"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_IncreaseDecreaseInDeferredRevenueAndCustomerAdvancesAndDeposits" xlink:label="us-gaap_IncreaseDecreaseInDeferredRevenueAndCustomerAdvancesAndDeposits"/>
+    <loc xlink:type="locator" xlink:href="tsla-20121231.xsd#tsla_IncreaseDecreaseInInventoriesAndPropertySubjectToOrAvailableForOperatingLease" xlink:label="tsla_IncreaseDecreaseInInventoriesAndPropertySubjectToOrAvailableForOperatingLease"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_IncreaseDecreaseInOtherNoncurrentLiabilities" xlink:label="us-gaap_IncreaseDecreaseInOtherNoncurrentLiabilities"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_IncreaseDecreaseInOtherOperatingAssets" xlink:label="us-gaap_IncreaseDecreaseInOtherOperatingAssets"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets" xlink:label="us-gaap_IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_IncreaseDecreaseInRestrictedCash" xlink:label="us-gaap_IncreaseDecreaseInRestrictedCash"/>
+    <loc xlink:type="locator" xlink:href="tsla-20121231.xsd#tsla_IncreaseDecreaseInRestrictedCashAndCashEquivalents" xlink:label="tsla_IncreaseDecreaseInRestrictedCashAndCashEquivalents"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_InventoryWriteDown" xlink:label="us-gaap_InventoryWriteDown"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_NetCashProvidedByUsedInFinancingActivities" xlink:label="us-gaap_NetCashProvidedByUsedInFinancingActivities"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_NetCashProvidedByUsedInInvestingActivities" xlink:label="us-gaap_NetCashProvidedByUsedInInvestingActivities"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_NetCashProvidedByUsedInOperatingActivities" xlink:label="us-gaap_NetCashProvidedByUsedInOperatingActivities"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_NetIncomeLoss" xlink:label="us-gaap_NetIncomeLoss"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_PaymentOfFinancingAndStockIssuanceCosts" xlink:label="us-gaap_PaymentOfFinancingAndStockIssuanceCosts"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_PaymentsToAcquireAssetsInvestingActivities" xlink:label="us-gaap_PaymentsToAcquireAssetsInvestingActivities"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_PaymentsToAcquireMarketableSecurities" xlink:label="us-gaap_PaymentsToAcquireMarketableSecurities"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_PaymentsToAcquirePropertyPlantAndEquipment" xlink:label="us-gaap_PaymentsToAcquirePropertyPlantAndEquipment"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_ProceedsFromIssuanceOfLongTermDebt" xlink:label="us-gaap_ProceedsFromIssuanceOfLongTermDebt"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_ProceedsFromIssuanceOfPrivatePlacement" xlink:label="us-gaap_ProceedsFromIssuanceOfPrivatePlacement"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_ProceedsFromIssuanceOfSharesUnderIncentiveAndShareBasedCompensationPlansIncludingStockOptions" xlink:label="us-gaap_ProceedsFromIssuanceOfSharesUnderIncentiveAndShareBasedCompensationPlansIncludingStockOptions"/>
+    <loc xlink:type="locator" xlink:href="tsla-20121231.xsd#tsla_ProceedsFromIssuancePublicOffering" xlink:label="tsla_ProceedsFromIssuancePublicOffering"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities" xlink:label="us-gaap_ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_ProceedsFromRepaymentsOfLongTermDebtAndCapitalSecurities" xlink:label="us-gaap_ProceedsFromRepaymentsOfLongTermDebtAndCapitalSecurities"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_RepaymentsOfLongTermDebt" xlink:label="us-gaap_RepaymentsOfLongTermDebt"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_ShareBasedCompensation" xlink:label="us-gaap_ShareBasedCompensation"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_UnrealizedGainLossOnDerivatives" xlink:label="us-gaap_UnrealizedGainLossOnDerivatives"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_CashAndCashEquivalentsPeriodIncreaseDecrease" xlink:to="us-gaap_NetCashProvidedByUsedInOperatingActivities" order="1.1900" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_CashAndCashEquivalentsPeriodIncreaseDecrease" xlink:to="us-gaap_NetCashProvidedByUsedInInvestingActivities" order="1.2600" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_CashAndCashEquivalentsPeriodIncreaseDecrease" xlink:to="us-gaap_NetCashProvidedByUsedInFinancingActivities" order="1.3500" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInFinancingActivities" xlink:to="tsla_ProceedsFromIssuancePublicOffering" order="1.2700" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInFinancingActivities" xlink:to="us-gaap_ProceedsFromIssuanceOfPrivatePlacement" order="1.2800" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInFinancingActivities" xlink:to="us-gaap_ProceedsFromRepaymentsOfLongTermDebtAndCapitalSecurities" order="1.2900" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInFinancingActivities" xlink:to="us-gaap_ProceedsFromIssuanceOfLongTermDebt" order="1.3000" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInFinancingActivities" xlink:to="us-gaap_RepaymentsOfLongTermDebt" order="1.3100" weight="-1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInFinancingActivities" xlink:to="us-gaap_ProceedsFromIssuanceOfSharesUnderIncentiveAndShareBasedCompensationPlansIncludingStockOptions" order="1.3200" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInFinancingActivities" xlink:to="us-gaap_ExcessTaxBenefitFromShareBasedCompensationFinancingActivities" order="1.3300" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInFinancingActivities" xlink:to="us-gaap_PaymentOfFinancingAndStockIssuanceCosts" order="1.3400" weight="-1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInInvestingActivities" xlink:to="us-gaap_PaymentsToAcquireMarketableSecurities" order="1.2000" weight="-1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInInvestingActivities" xlink:to="us-gaap_ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities" order="1.2100" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInInvestingActivities" xlink:to="us-gaap_PaymentsToAcquireAssetsInvestingActivities" order="1.2200" weight="-1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInInvestingActivities" xlink:to="us-gaap_PaymentsToAcquirePropertyPlantAndEquipment" order="1.2300" weight="-1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInInvestingActivities" xlink:to="tsla_IncreaseDecreaseInRestrictedCashAndCashEquivalents" order="1.2400" weight="-1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInInvestingActivities" xlink:to="us-gaap_IncreaseDecreaseInRestrictedCash" order="1.2500" weight="-1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInOperatingActivities" xlink:to="us-gaap_NetIncomeLoss" order="1.0100" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInOperatingActivities" xlink:to="us-gaap_DepreciationAndAmortization" order="1.0200" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInOperatingActivities" xlink:to="us-gaap_UnrealizedGainLossOnDerivatives" order="1.0300" weight="-1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInOperatingActivities" xlink:to="us-gaap_AccretionAmortizationOfDiscountsAndPremiumsInvestments" order="1.0400" weight="-1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInOperatingActivities" xlink:to="us-gaap_ShareBasedCompensation" order="1.0500" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInOperatingActivities" xlink:to="us-gaap_ExcessTaxBenefitFromShareBasedCompensationOperatingActivities" order="1.0600" weight="-1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInOperatingActivities" xlink:to="us-gaap_GainLossOnDispositionOfProperty" order="1.0700" weight="-1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInOperatingActivities" xlink:to="us-gaap_InventoryWriteDown" order="1.0800" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInOperatingActivities" xlink:to="us-gaap_IncreaseDecreaseInAccountsReceivable" order="1.0900" weight="-1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInOperatingActivities" xlink:to="tsla_IncreaseDecreaseInInventoriesAndPropertySubjectToOrAvailableForOperatingLease" order="1.1000" weight="-1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInOperatingActivities" xlink:to="us-gaap_IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets" order="1.1100" weight="-1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInOperatingActivities" xlink:to="us-gaap_IncreaseDecreaseInOtherOperatingAssets" order="1.1200" weight="-1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInOperatingActivities" xlink:to="us-gaap_IncreaseDecreaseInAccountsPayable" order="1.1300" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInOperatingActivities" xlink:to="us-gaap_IncreaseDecreaseInAccruedLiabilities" order="1.1400" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInOperatingActivities" xlink:to="tsla_IncreaseDecreaseInDeferredDevelopmentCompensation" order="1.1500" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInOperatingActivities" xlink:to="us-gaap_IncreaseDecreaseInDeferredRevenue" order="1.1600" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInOperatingActivities" xlink:to="us-gaap_IncreaseDecreaseInDeferredRevenueAndCustomerAdvancesAndDeposits" order="1.1700" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_NetCashProvidedByUsedInOperatingActivities" xlink:to="us-gaap_IncreaseDecreaseInOtherNoncurrentLiabilities" order="1.1800" weight="1.00" priority="2" use="optional"/>
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureOverviewOfCompanyAdditionalInformation">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureSummaryOfSignificantAccountingPoliciesScheduleOfAutomotiveSales">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureSummaryOfSignificantAccountingPoliciesAdditionalInformation">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureSummaryOfSignificantAccountingPoliciesSummaryOfAccountsReceivableInExcessOfTenOfTotalAccountsReceivable">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureSummaryOfSignificantAccountingPoliciesScheduleOfEstimatedUsefulLivesOfRelatedAssets">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureSummaryOfSignificantAccountingPoliciesScheduleOfAccruedWarrantyActivity">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureSummaryOfSignificantAccountingPoliciesScheduleOfPotentialCommonSharesOutstandingThatWereExcludedFromComputationOfBasicAndDiluted">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureBalanceSheetComponentsScheduleOfInventory">
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_InventoryFinishedGoods" xlink:label="us-gaap_InventoryFinishedGoods"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_InventoryNet" xlink:label="us-gaap_InventoryNet"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_InventoryRawMaterials" xlink:label="us-gaap_InventoryRawMaterials"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_InventoryWorkInProcess" xlink:label="us-gaap_InventoryWorkInProcess"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_OtherInventoriesSpareParts" xlink:label="us-gaap_OtherInventoriesSpareParts"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_InventoryNet" xlink:to="us-gaap_InventoryRawMaterials" order="1.0100" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_InventoryNet" xlink:to="us-gaap_InventoryWorkInProcess" order="1.0200" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_InventoryNet" xlink:to="us-gaap_InventoryFinishedGoods" order="1.0300" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_InventoryNet" xlink:to="us-gaap_OtherInventoriesSpareParts" order="1.0400" weight="1.00" priority="2" use="optional"/>
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureBalanceSheetComponentsAdditionalInformation">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureBalanceSheetComponentsScheduleOfPropertyPlantAndEquipmentNet">
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment" xlink:label="us-gaap_AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_PropertyPlantAndEquipmentGross" xlink:label="us-gaap_PropertyPlantAndEquipmentGross"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_PropertyPlantAndEquipmentNet" xlink:label="us-gaap_PropertyPlantAndEquipmentNet"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_PropertyPlantAndEquipmentNet" xlink:to="us-gaap_PropertyPlantAndEquipmentGross" order="1.0100" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_PropertyPlantAndEquipmentNet" xlink:to="us-gaap_AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment" order="1.0200" weight="-1.00" priority="2" use="optional"/>
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureBalanceSheetComponentsScheduleOfOtherAssets">
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_OtherAssetsMiscellaneousNoncurrent" xlink:label="us-gaap_OtherAssetsMiscellaneousNoncurrent"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_OtherAssetsNoncurrent" xlink:label="us-gaap_OtherAssetsNoncurrent"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_OtherIntangibleAssetsNet" xlink:label="us-gaap_OtherIntangibleAssetsNet"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_UnamortizedDebtIssuanceExpense" xlink:label="us-gaap_UnamortizedDebtIssuanceExpense"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_OtherAssetsNoncurrent" xlink:to="us-gaap_OtherIntangibleAssetsNet" order="1.0100" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_OtherAssetsNoncurrent" xlink:to="us-gaap_UnamortizedDebtIssuanceExpense" order="1.0200" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_OtherAssetsNoncurrent" xlink:to="us-gaap_OtherAssetsMiscellaneousNoncurrent" order="1.0300" weight="1.00" priority="2" use="optional"/>
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureBalanceSheetComponentsScheduleOfAccruedLiabilities">
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_AccruedLiabilitiesCurrent" xlink:label="us-gaap_AccruedLiabilitiesCurrent"/>
+    <loc xlink:type="locator" xlink:href="tsla-20121231.xsd#tsla_AccruedPurchases" xlink:label="tsla_AccruedPurchases"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_EmployeeRelatedLiabilitiesCurrent" xlink:label="us-gaap_EmployeeRelatedLiabilitiesCurrent"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_OtherAccruedLiabilitiesCurrent" xlink:label="us-gaap_OtherAccruedLiabilitiesCurrent"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_ProductWarrantyAccrualClassifiedCurrent" xlink:label="us-gaap_ProductWarrantyAccrualClassifiedCurrent"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_TaxesPayableCurrent" xlink:label="us-gaap_TaxesPayableCurrent"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_AccruedLiabilitiesCurrent" xlink:to="us-gaap_EmployeeRelatedLiabilitiesCurrent" order="1.0100" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_AccruedLiabilitiesCurrent" xlink:to="tsla_AccruedPurchases" order="1.0200" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_AccruedLiabilitiesCurrent" xlink:to="us-gaap_TaxesPayableCurrent" order="1.0300" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_AccruedLiabilitiesCurrent" xlink:to="us-gaap_ProductWarrantyAccrualClassifiedCurrent" order="1.0400" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_AccruedLiabilitiesCurrent" xlink:to="us-gaap_OtherAccruedLiabilitiesCurrent" order="1.0500" weight="1.00" priority="2" use="optional"/>
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureBalanceSheetComponentsScheduleOfOtherLongTermLiabilities">
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_AccruedEnvironmentalLossContingenciesNoncurrent" xlink:label="us-gaap_AccruedEnvironmentalLossContingenciesNoncurrent"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_DeferredRentCreditNoncurrent" xlink:label="us-gaap_DeferredRentCreditNoncurrent"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_OtherLiabilitiesNoncurrent" xlink:label="us-gaap_OtherLiabilitiesNoncurrent"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_OtherSundryLiabilitiesNoncurrent" xlink:label="us-gaap_OtherSundryLiabilitiesNoncurrent"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_ProductWarrantyAccrualNoncurrent" xlink:label="us-gaap_ProductWarrantyAccrualNoncurrent"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_OtherLiabilitiesNoncurrent" xlink:to="us-gaap_ProductWarrantyAccrualNoncurrent" order="1.0100" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_OtherLiabilitiesNoncurrent" xlink:to="us-gaap_DeferredRentCreditNoncurrent" order="1.0200" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_OtherLiabilitiesNoncurrent" xlink:to="us-gaap_AccruedEnvironmentalLossContingenciesNoncurrent" order="1.0300" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_OtherLiabilitiesNoncurrent" xlink:to="us-gaap_OtherSundryLiabilitiesNoncurrent" order="1.0400" weight="1.00" priority="2" use="optional"/>
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureFairValueOfFinancialInstrumentsScheduleOfFairValueHierarchyOfFinancialAssetsAndFinancialLiabilitiesCarriedAtFairValue">
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_ForeignCurrencyContractsLiabilityFairValueDisclosure" xlink:label="us-gaap_ForeignCurrencyContractsLiabilityFairValueDisclosure"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_LiabilitiesFairValueDisclosure" xlink:label="us-gaap_LiabilitiesFairValueDisclosure"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_OtherLiabilitiesFairValueDisclosure" xlink:label="us-gaap_OtherLiabilitiesFairValueDisclosure"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_LiabilitiesFairValueDisclosure" xlink:to="us-gaap_OtherLiabilitiesFairValueDisclosure" order="1.0100" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_LiabilitiesFairValueDisclosure" xlink:to="us-gaap_ForeignCurrencyContractsLiabilityFairValueDisclosure" order="1.0200" weight="1.00" priority="2" use="optional"/>
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureFairValueOfFinancialInstrumentsScheduleOfAvailableforSaleMarketableSecurities">
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_AvailableForSaleSecuritiesAmortizedCost" xlink:label="us-gaap_AvailableForSaleSecuritiesAmortizedCost"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_AvailableForSaleSecuritiesFairValueDisclosure" xlink:label="us-gaap_AvailableForSaleSecuritiesFairValueDisclosure"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_AvailableforsaleSecuritiesGrossUnrealizedGain" xlink:label="us-gaap_AvailableforsaleSecuritiesGrossUnrealizedGain"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_AvailableForSaleSecuritiesGrossUnrealizedLosses1" xlink:label="us-gaap_AvailableForSaleSecuritiesGrossUnrealizedLosses1"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_AvailableForSaleSecuritiesFairValueDisclosure" xlink:to="us-gaap_AvailableForSaleSecuritiesAmortizedCost" order="1.0100" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_AvailableForSaleSecuritiesFairValueDisclosure" xlink:to="us-gaap_AvailableforsaleSecuritiesGrossUnrealizedGain" order="1.0200" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_AvailableForSaleSecuritiesFairValueDisclosure" xlink:to="us-gaap_AvailableForSaleSecuritiesGrossUnrealizedLosses1" order="1.0300" weight="-1.00" priority="2" use="optional"/>
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureFairValueOfFinancialInstrumentsScheduleOfChangesInFairValueOfCommonStockWarrantLiability">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureFairValueOfFinancialInstrumentsAdditionalInformation">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureReservationPaymentsAdditionalInformation">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureConvertiblePreferredStockScheduleOfConvertiblePreferredStockPriorToConversionIntoCommonStock">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureConvertiblePreferredStockScheduleOfConvertiblePreferredStockPriorToConversionIntoCommonStockParenthetical">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureConvertiblePreferredStockAdditionalInformation">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureConvertiblePreferredStockWarrantsAdditionalInformation">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureDepartmentOfEnergyLoanFacilityAdditionalInformation">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureDepartmentOfEnergyLoanFacilityScheduleOfDoeLoanFacilityDrawDowns">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureCommonStockAdditionalInformation">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureEquityIncentivePlansAdditionalInformation">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureEquityIncentivePlansSummaryOfOptionActivityUnderPlan">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureEquityIncentivePlansScheduleOfStockOptionsOutstandingAndExercisable">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureEquityIncentivePlansScheduleOfFairValueOfOptionAwardAndEmployeeStockPurchasePlanOnGrantDate">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureEquityIncentivePlansScheduleOfFairValueOfCommonStock">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureEquityIncentivePlansSummaryOfConsolidatedStockBasedCompensationExpense">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureIncomeTaxesAdditionalInformation">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureIncomeTaxesScheduleOfNetLossBeforeProvisionForIncomeTaxes">
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic" xlink:label="us-gaap_IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest" xlink:label="us-gaap_IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_IncomeLossFromContinuingOperationsBeforeIncomeTaxesForeign" xlink:label="us-gaap_IncomeLossFromContinuingOperationsBeforeIncomeTaxesForeign"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest" xlink:to="us-gaap_IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic" order="1.0100" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest" xlink:to="us-gaap_IncomeLossFromContinuingOperationsBeforeIncomeTaxesForeign" order="1.0200" weight="1.00" priority="2" use="optional"/>
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureIncomeTaxesComponentsOfProvisionForIncomeTaxes">
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_CurrentForeignTaxExpenseBenefit" xlink:label="us-gaap_CurrentForeignTaxExpenseBenefit"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_CurrentIncomeTaxExpenseBenefit" xlink:label="us-gaap_CurrentIncomeTaxExpenseBenefit"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_CurrentStateAndLocalTaxExpenseBenefit" xlink:label="us-gaap_CurrentStateAndLocalTaxExpenseBenefit"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_DeferredFederalIncomeTaxExpenseBenefit" xlink:label="us-gaap_DeferredFederalIncomeTaxExpenseBenefit"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_DeferredForeignIncomeTaxExpenseBenefit" xlink:label="us-gaap_DeferredForeignIncomeTaxExpenseBenefit"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_DeferredIncomeTaxExpenseBenefit" xlink:label="us-gaap_DeferredIncomeTaxExpenseBenefit"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_DeferredStateAndLocalIncomeTaxExpenseBenefit" xlink:label="us-gaap_DeferredStateAndLocalIncomeTaxExpenseBenefit"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_IncomeTaxExpenseBenefit" xlink:label="us-gaap_IncomeTaxExpenseBenefit"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_CurrentIncomeTaxExpenseBenefit" xlink:to="us-gaap_CurrentStateAndLocalTaxExpenseBenefit" order="1.0100" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_CurrentIncomeTaxExpenseBenefit" xlink:to="us-gaap_CurrentForeignTaxExpenseBenefit" order="1.0200" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_DeferredIncomeTaxExpenseBenefit" xlink:to="us-gaap_DeferredFederalIncomeTaxExpenseBenefit" order="1.0400" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_DeferredIncomeTaxExpenseBenefit" xlink:to="us-gaap_DeferredStateAndLocalIncomeTaxExpenseBenefit" order="1.0500" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_DeferredIncomeTaxExpenseBenefit" xlink:to="us-gaap_DeferredForeignIncomeTaxExpenseBenefit" order="1.0600" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_IncomeTaxExpenseBenefit" xlink:to="us-gaap_CurrentIncomeTaxExpenseBenefit" order="1.0300" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_IncomeTaxExpenseBenefit" xlink:to="us-gaap_DeferredIncomeTaxExpenseBenefit" order="1.0700" weight="1.00" priority="2" use="optional"/>
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureIncomeTaxesScheduleOfDeferredTaxAssetsLiabilities">
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_DeferredTaxAssetsDeferredIncome" xlink:label="us-gaap_DeferredTaxAssetsDeferredIncome"/>
+    <loc xlink:type="locator" xlink:href="tsla-20121231.xsd#tsla_DeferredTaxAssetsDepreciationAndAmortization" xlink:label="tsla_DeferredTaxAssetsDepreciationAndAmortization"/>
+    <loc xlink:type="locator" xlink:href="tsla-20121231.xsd#tsla_DeferredTaxAssetsInventoryAndWarrantyReserves" xlink:label="tsla_DeferredTaxAssetsInventoryAndWarrantyReserves"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_DeferredTaxAssetsLiabilitiesNet" xlink:label="us-gaap_DeferredTaxAssetsLiabilitiesNet"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_DeferredTaxAssetsNet" xlink:label="us-gaap_DeferredTaxAssetsNet"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_DeferredTaxAssetsOperatingLossCarryforwards" xlink:label="us-gaap_DeferredTaxAssetsOperatingLossCarryforwards"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_DeferredTaxAssetsTaxCreditCarryforwardsResearch" xlink:label="us-gaap_DeferredTaxAssetsTaxCreditCarryforwardsResearch"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_DeferredTaxAssetsTaxDeferredExpenseReservesAndAccrualsOther" xlink:label="us-gaap_DeferredTaxAssetsTaxDeferredExpenseReservesAndAccrualsOther"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_DeferredTaxAssetsValuationAllowance" xlink:label="us-gaap_DeferredTaxAssetsValuationAllowance"/>
+    <loc xlink:type="locator" xlink:href="tsla-20121231.xsd#tsla_DeferredTaxLiabilitiesDepreciationAndAmortization" xlink:label="tsla_DeferredTaxLiabilitiesDepreciationAndAmortization"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_DeferredTaxLiabilitiesOther" xlink:label="us-gaap_DeferredTaxLiabilitiesOther"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_DeferredTaxAssetsLiabilitiesNet" xlink:to="us-gaap_DeferredTaxAssetsNet" order="1.0700" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_DeferredTaxAssetsLiabilitiesNet" xlink:to="us-gaap_DeferredTaxAssetsValuationAllowance" order="1.0800" weight="-1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_DeferredTaxAssetsLiabilitiesNet" xlink:to="us-gaap_DeferredTaxLiabilitiesOther" order="1.0900" weight="-1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_DeferredTaxAssetsLiabilitiesNet" xlink:to="tsla_DeferredTaxLiabilitiesDepreciationAndAmortization" order="1.1000" weight="-1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_DeferredTaxAssetsNet" xlink:to="us-gaap_DeferredTaxAssetsOperatingLossCarryforwards" order="1.0100" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_DeferredTaxAssetsNet" xlink:to="us-gaap_DeferredTaxAssetsTaxCreditCarryforwardsResearch" order="1.0200" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_DeferredTaxAssetsNet" xlink:to="us-gaap_DeferredTaxAssetsDeferredIncome" order="1.0300" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_DeferredTaxAssetsNet" xlink:to="tsla_DeferredTaxAssetsInventoryAndWarrantyReserves" order="1.0400" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_DeferredTaxAssetsNet" xlink:to="tsla_DeferredTaxAssetsDepreciationAndAmortization" order="1.0500" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_DeferredTaxAssetsNet" xlink:to="us-gaap_DeferredTaxAssetsTaxDeferredExpenseReservesAndAccrualsOther" order="1.0600" weight="1.00" priority="2" use="optional"/>
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureIncomeTaxesScheduleOfReconciliationOfStatutoryFederalIncomeTaxesToEffectiveTaxes">
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_IncomeTaxExpenseBenefit" xlink:label="us-gaap_IncomeTaxExpenseBenefit"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_IncomeTaxReconciliationChangeInDeferredTaxAssetsValuationAllowance" xlink:label="us-gaap_IncomeTaxReconciliationChangeInDeferredTaxAssetsValuationAllowance"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_IncomeTaxReconciliationForeignIncomeTaxRateDifferential" xlink:label="us-gaap_IncomeTaxReconciliationForeignIncomeTaxRateDifferential"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_IncomeTaxReconciliationIncomeTaxExpenseBenefitAtFederalStatutoryIncomeTaxRate" xlink:label="us-gaap_IncomeTaxReconciliationIncomeTaxExpenseBenefitAtFederalStatutoryIncomeTaxRate"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_IncomeTaxReconciliationNondeductibleExpense" xlink:label="us-gaap_IncomeTaxReconciliationNondeductibleExpense"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_IncomeTaxReconciliationOtherReconcilingItems" xlink:label="us-gaap_IncomeTaxReconciliationOtherReconcilingItems"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_IncomeTaxReconciliationStateAndLocalIncomeTaxes" xlink:label="us-gaap_IncomeTaxReconciliationStateAndLocalIncomeTaxes"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_IncomeTaxReconciliationTaxCredits" xlink:label="us-gaap_IncomeTaxReconciliationTaxCredits"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_IncomeTaxExpenseBenefit" xlink:to="us-gaap_IncomeTaxReconciliationIncomeTaxExpenseBenefitAtFederalStatutoryIncomeTaxRate" order="1.0100" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_IncomeTaxExpenseBenefit" xlink:to="us-gaap_IncomeTaxReconciliationStateAndLocalIncomeTaxes" order="1.0200" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_IncomeTaxExpenseBenefit" xlink:to="us-gaap_IncomeTaxReconciliationNondeductibleExpense" order="1.0300" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_IncomeTaxExpenseBenefit" xlink:to="us-gaap_IncomeTaxReconciliationForeignIncomeTaxRateDifferential" order="1.0400" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_IncomeTaxExpenseBenefit" xlink:to="us-gaap_IncomeTaxReconciliationTaxCredits" order="1.0500" weight="-1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_IncomeTaxExpenseBenefit" xlink:to="us-gaap_IncomeTaxReconciliationOtherReconcilingItems" order="1.0600" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_IncomeTaxExpenseBenefit" xlink:to="us-gaap_IncomeTaxReconciliationChangeInDeferredTaxAssetsValuationAllowance" order="1.0700" weight="1.00" priority="2" use="optional"/>
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureIncomeTaxesScheduleOfAggregateChangesInBalanceOfGrossUnrecognizedTaxBenefits">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureInformationAboutGeographicAreasAdditionalInformation">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureInformationAboutGeographicAreasScheduleOfRevenuesByGeographicArea">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureInformationAboutGeographicAreasScheduleOfLongLivedAssetsByGeographicArea">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureStrategicPartnershipsAdditionalInformation">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureCommitmentsAndContingenciesAdditionalInformation">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureCommitmentsAndContingenciesScheduleOfFutureMinimumCommitmentsForLeases">
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_CapitalLeaseObligations" xlink:label="us-gaap_CapitalLeaseObligations"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_CapitalLeasesFutureMinimumPaymentsDue" xlink:label="us-gaap_CapitalLeasesFutureMinimumPaymentsDue"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_CapitalLeasesFutureMinimumPaymentsDueCurrent" xlink:label="us-gaap_CapitalLeasesFutureMinimumPaymentsDueCurrent"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_CapitalLeasesFutureMinimumPaymentsDueInFourYears" xlink:label="us-gaap_CapitalLeasesFutureMinimumPaymentsDueInFourYears"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_CapitalLeasesFutureMinimumPaymentsDueInThreeYears" xlink:label="us-gaap_CapitalLeasesFutureMinimumPaymentsDueInThreeYears"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_CapitalLeasesFutureMinimumPaymentsDueInTwoYears" xlink:label="us-gaap_CapitalLeasesFutureMinimumPaymentsDueInTwoYears"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_CapitalLeasesFutureMinimumPaymentsDueThereafter" xlink:label="us-gaap_CapitalLeasesFutureMinimumPaymentsDueThereafter"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_CapitalLeasesFutureMinimumPaymentsInterestIncludedInPayments" xlink:label="us-gaap_CapitalLeasesFutureMinimumPaymentsInterestIncludedInPayments"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_OperatingLeasesFutureMinimumPaymentsDue" xlink:label="us-gaap_OperatingLeasesFutureMinimumPaymentsDue"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_OperatingLeasesFutureMinimumPaymentsDueCurrent" xlink:label="us-gaap_OperatingLeasesFutureMinimumPaymentsDueCurrent"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_OperatingLeasesFutureMinimumPaymentsDueInFourYears" xlink:label="us-gaap_OperatingLeasesFutureMinimumPaymentsDueInFourYears"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_OperatingLeasesFutureMinimumPaymentsDueInThreeYears" xlink:label="us-gaap_OperatingLeasesFutureMinimumPaymentsDueInThreeYears"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_OperatingLeasesFutureMinimumPaymentsDueInTwoYears" xlink:label="us-gaap_OperatingLeasesFutureMinimumPaymentsDueInTwoYears"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_OperatingLeasesFutureMinimumPaymentsDueThereafter" xlink:label="us-gaap_OperatingLeasesFutureMinimumPaymentsDueThereafter"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_CapitalLeaseObligations" xlink:to="us-gaap_CapitalLeasesFutureMinimumPaymentsDue" order="1.1100" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_CapitalLeaseObligations" xlink:to="us-gaap_CapitalLeasesFutureMinimumPaymentsInterestIncludedInPayments" order="1.1200" weight="-1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_CapitalLeasesFutureMinimumPaymentsDue" xlink:to="us-gaap_CapitalLeasesFutureMinimumPaymentsDueCurrent" order="1.0600" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_CapitalLeasesFutureMinimumPaymentsDue" xlink:to="us-gaap_CapitalLeasesFutureMinimumPaymentsDueInTwoYears" order="1.0700" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_CapitalLeasesFutureMinimumPaymentsDue" xlink:to="us-gaap_CapitalLeasesFutureMinimumPaymentsDueInThreeYears" order="1.0800" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_CapitalLeasesFutureMinimumPaymentsDue" xlink:to="us-gaap_CapitalLeasesFutureMinimumPaymentsDueInFourYears" order="1.0900" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_CapitalLeasesFutureMinimumPaymentsDue" xlink:to="us-gaap_CapitalLeasesFutureMinimumPaymentsDueThereafter" order="1.1000" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_OperatingLeasesFutureMinimumPaymentsDue" xlink:to="us-gaap_OperatingLeasesFutureMinimumPaymentsDueCurrent" order="1.0100" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_OperatingLeasesFutureMinimumPaymentsDue" xlink:to="us-gaap_OperatingLeasesFutureMinimumPaymentsDueInTwoYears" order="1.0200" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_OperatingLeasesFutureMinimumPaymentsDue" xlink:to="us-gaap_OperatingLeasesFutureMinimumPaymentsDueInThreeYears" order="1.0300" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_OperatingLeasesFutureMinimumPaymentsDue" xlink:to="us-gaap_OperatingLeasesFutureMinimumPaymentsDueInFourYears" order="1.0400" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_OperatingLeasesFutureMinimumPaymentsDue" xlink:to="us-gaap_OperatingLeasesFutureMinimumPaymentsDueThereafter" order="1.0500" weight="1.00" priority="2" use="optional"/>
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureCommitmentsAndContingenciesScheduleOfFutureLoanRepayments">
+    <loc xlink:type="locator" xlink:href="tsla-20121231.xsd#tsla_AmountsRepresentingInterestNotYetIncurred" xlink:label="tsla_AmountsRepresentingInterestNotYetIncurred"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_LongTermDebt" xlink:label="us-gaap_LongTermDebt"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_LongTermDebtMaturitiesRepaymentsOfPrincipalAfterYearFive" xlink:label="us-gaap_LongTermDebtMaturitiesRepaymentsOfPrincipalAfterYearFive"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFive" xlink:label="us-gaap_LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFive"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFour" xlink:label="us-gaap_LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFour"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_LongTermDebtMaturitiesRepaymentsOfPrincipalInYearThree" xlink:label="us-gaap_LongTermDebtMaturitiesRepaymentsOfPrincipalInYearThree"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_LongTermDebtMaturitiesRepaymentsOfPrincipalInYearTwo" xlink:label="us-gaap_LongTermDebtMaturitiesRepaymentsOfPrincipalInYearTwo"/>
+    <loc xlink:type="locator" xlink:href="http://xbrl.fasb.org/us-gaap/2012/elts/us-gaap-2012-01-31.xsd#us-gaap_LongTermLoansPayable" xlink:label="us-gaap_LongTermLoansPayable"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_LongTermDebt" xlink:to="us-gaap_LongTermLoansPayable" order="1.0600" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_LongTermDebt" xlink:to="tsla_AmountsRepresentingInterestNotYetIncurred" order="1.0700" weight="-1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_LongTermLoansPayable" xlink:to="us-gaap_LongTermDebtMaturitiesRepaymentsOfPrincipalInYearTwo" order="1.0100" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_LongTermLoansPayable" xlink:to="us-gaap_LongTermDebtMaturitiesRepaymentsOfPrincipalInYearThree" order="1.0200" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_LongTermLoansPayable" xlink:to="us-gaap_LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFour" order="1.0300" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_LongTermLoansPayable" xlink:to="us-gaap_LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFive" order="1.0400" weight="1.00" priority="2" use="optional"/>
+    <calculationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" xlink:from="us-gaap_LongTermLoansPayable" xlink:to="us-gaap_LongTermDebtMaturitiesRepaymentsOfPrincipalAfterYearFive" order="1.0500" weight="1.00" priority="2" use="optional"/>
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureSubsequentEventsAdditionalInformation">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureQuarterlyResultsOfOperationsScheduleOfSelectedQuarterlyResultsOfOperations">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/DisclosureRestatementOfUnauditedCondensedConsolidatedFinancialStatementsRestatementsOfCondensedConsolidatedStatementsOfCashFlows">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsNatureOfOperations">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsSignificantAccountingPoliciesTextBlock">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsSignificantAccountingPoliciesTextBlockPolicies">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsSignificantAccountingPoliciesTextBlockTables">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsSupplementalBalanceSheetDisclosuresTextBlock">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsSupplementalBalanceSheetDisclosuresTextBlockTables">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsFairValueDisclosuresTextBlock">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsFairValueDisclosuresTextBlockTables">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsReservationPaymentsTextBlock">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsPreferredStockTextBlock">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsPreferredStockTextBlockTables">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsConvertiblePreferredStockWarrantsTextBlock">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsDebtDisclosureTextBlock">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsDebtDisclosureTextBlockTables">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsStockholdersEquityNoteDisclosureTextBlock">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsShareholdersEquityAndShareBasedPaymentsTextBlock">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsShareholdersEquityAndShareBasedPaymentsTextBlockTables">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsIncomeTaxDisclosureTextBlock">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsIncomeTaxDisclosureTextBlockTables">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsSegmentReportingDisclosureTextBlock">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsSegmentReportingDisclosureTextBlockTables">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsLongTermContractsOrProgramsDisclosureTextBlock">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsCommitmentsAndContingenciesDisclosureTextBlock">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsCommitmentsAndContingenciesDisclosureTextBlockTables">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsSubsequentEventsTextBlock">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsQuarterlyFinancialInformationTextBlock">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsQuarterlyFinancialInformationTextBlockTables">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsCondensedFinancialStatementsTextBlock">
+  </calculationLink>
+  <calculationLink xlink:type="extended" xlink:role="http://www.teslamotors.com/taxonomy/role/NotesToFinancialStatementsCondensedFinancialStatementsTextBlockTables">
+  </calculationLink>
+</linkbase>
